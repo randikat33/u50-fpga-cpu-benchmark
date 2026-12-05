@@ -26,6 +26,12 @@
 // variance (Case::puts); a put gives the call by parity, C = P + S0 - K exp(-rT) (finalize_k). The call
 // payoff has infinite variance in Case II (Heston moment explosion: E[S_T^2] = inf for T > 13.2 years).
 #pragma once
+#ifndef __SYNTHESIS__
+#include <cstdlib>
+#include <fstream>
+#include <sstream>
+#include <vector>
+#endif
 #include <cmath>
 #include <cstdint>
 #include <cstring>
@@ -62,7 +68,29 @@ inline Case get_case(const std::string& n) {
     if (n == "II")  return {"II",  100, 15, 0.04, 0.3, 0.04, 0.9, -0.5, 0.0,  {70, 100, 140}, {37.169665, 16.649223, 5.138190}, 7u};
     if (n == "III") return {"III", 100, 5,  0.09, 1.0, 0.09, 1.0, -0.3, 0.0,  {70, 100, 140}, {38.772044, 21.795288, 9.983068}, 7u};
     if (n == "P1")  return {"P1",  100, 1,  0.04, 1.5, 0.04, 0.3, -0.6, 0.01, {70, 100, 140}, {31.260968, 8.095646, 0.141170}, 1u};
-    throw std::runtime_error("unknown case '" + n + "' (I, II, III, P1)");
+#ifndef __SYNTHESIS__
+    // Experiment E1 (addendum v0.12): further single-asset cases, read from the CSV file named by HQ_CASES
+    // (default results/e1/cases_e1.csv), one row per case:
+    //   name,T,v0,kappa,theta,eps,rho,r,ref0,ref1,ref2,puts      (S0 = 100, strikes 70, 100, 140 as above)
+    // The four cases above are unchanged and never read from the file.
+    {
+        const char* env = std::getenv("HQ_CASES");
+        std::ifstream f(env && *env ? env : "results/e1/cases_e1.csv");
+        std::string line;
+        while (f && std::getline(f, line)) {
+            if (line.empty() || line[0] == '#' || line.compare(0, 5, "name,") == 0) continue;
+            std::stringstream ss(line);
+            std::string tok;
+            std::vector<std::string> v;
+            while (std::getline(ss, tok, ',')) v.push_back(tok);
+            if (v.size() < 12 || v[0] != n) continue;
+            Case c{n, 100, std::stod(v[1]), std::stod(v[2]), std::stod(v[3]), std::stod(v[4]), std::stod(v[5]), std::stod(v[6]),
+                   std::stod(v[7]), {70, 100, 140}, {std::stod(v[8]), std::stod(v[9]), std::stod(v[10])}, (unsigned)std::stoul(v[11])};
+            return c;
+        }
+    }
+#endif
+    throw std::runtime_error("unknown case '" + n + "' (I, II, III, P1, or a case in $HQ_CASES / results/e1/cases_e1.csv)");
 }
 
 // ------------------------------------------------------------------ float parameter block

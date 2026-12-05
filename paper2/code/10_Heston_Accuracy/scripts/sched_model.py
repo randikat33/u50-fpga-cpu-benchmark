@@ -49,8 +49,8 @@ MAIN = ("I", "II", "III", "P1")
 METHODS = {c: ("ft", "qe") for c in CASES}
 METHODS["A"] = ("plain", "cv")
 MIX = (("1%", 8), ("0.3%", 8), ("0.1%", 4))
-BOOK_SEED = 20261023
-CLASS_SEED0 = 20262400
+BOOK_SEED = int(os.environ.get("SCHED_BOOK_SEED", 20261023))        # addendum v0.12 (E2): new batches set both seeds
+CLASS_SEED0 = int(os.environ.get("SCHED_CLASS_SEED0", 20262400))   # through the environment; unset = v0.8-v0.11
 T_OV_LOCAL = 1e-4
 FDESIGN = {("main", "ft"): "ft", ("main", "qe"): "qe", ("sec", "ft"): "bft", ("sec", "qe"): "bqe", ("sec", "plain"): "asian", ("sec", "cv"): "asian"}
 DORDER = {"ft": 0, "qe": 1, "bft": 2, "bqe": 3, "asian": 4}

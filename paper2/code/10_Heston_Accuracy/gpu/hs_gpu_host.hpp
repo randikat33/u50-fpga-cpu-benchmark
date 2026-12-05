@@ -3,6 +3,8 @@
 #pragma once
 #include <cmath>
 #include <cstdio>
+#include <cstdlib>
+#include <fstream>
 #include <map>
 #include <sstream>
 #include <stdexcept>
@@ -27,7 +29,26 @@ inline CaseDef get_case(const std::string& n) {
     if (n == "P1")  return {"P1",  K_HESTON, 100, 1,  0.04, 1.5, 0.04, 0.3, -0.6, 0.01, 0, {70, 100, 140}, {31.260968, 8.095646, 0.141170}, 1u, 0};
     if (n == "B")   return {"B",   K_BASKET, 100.35, 1, 0.04, 1.5, 0.04, 0.3, -0.6, 0.01, 0, {90, 100, 110}, {11.39530252, 3.43639142, 0.32110944}, 3u, 0};
     if (n == "A")   return {"A",   K_ASIAN,  100, 1,  0, 0, 0, 0, 0, 0.05, 0.2, {90, 100, 110}, {12.61135515, 5.78194327, 2.00405513}, 0u, 250};
-    throw std::runtime_error("unknown case '" + n + "' (I, II, III, P1, B, A)");
+    // Experiment E1 (addendum v0.12): further single-asset Heston cases, read from the CSV file named by HQ_CASES
+    // (default results/e1/cases_e1.csv), one row per case: name,T,v0,kappa,theta,eps,rho,r,ref0,ref1,ref2,puts
+    // (S0 = 100, strikes 70, 100, 140; the same file and format as common/hq_model.hpp). The six cases above are
+    // unchanged and never read from the file.
+    {
+        const char* env = std::getenv("HQ_CASES");
+        std::ifstream f(env && *env ? env : "results/e1/cases_e1.csv");
+        std::string line;
+        while (f && std::getline(f, line)) {
+            if (line.empty() || line[0] == '#' || line.compare(0, 5, "name,") == 0) continue;
+            std::stringstream ss(line);
+            std::string tok;
+            std::vector<std::string> v;
+            while (std::getline(ss, tok, ',')) v.push_back(tok);
+            if (v.size() < 12 || v[0] != n) continue;
+            return {n, K_HESTON, 100, std::stod(v[1]), std::stod(v[2]), std::stod(v[3]), std::stod(v[4]), std::stod(v[5]), std::stod(v[6]),
+                    std::stod(v[7]), 0, {70, 100, 140}, {std::stod(v[8]), std::stod(v[9]), std::stod(v[10])}, (unsigned)std::stoul(v[11]), 0};
+        }
+    }
+    throw std::runtime_error("unknown case '" + n + "' (I, II, III, P1, B, A, or a case in $HQ_CASES / results/e1/cases_e1.csv)");
 }
 inline const double BETA_A[HS_NK] = {1.042439138, 1.032183413, 1.058812805};   // results/beta_A.csv (calibration)
 
