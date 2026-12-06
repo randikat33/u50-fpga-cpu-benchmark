@@ -1,0 +1,19 @@
+host: csetuf13 (10.8.100.27), CPU 13th Gen Intel Core i7-13700
+ Board Part Number : N/A
+ Chassis Serial Number : N/A
+ Current Power Limit : 285.00 W
+ Current Power Limit : N/A
+ Default Power Limit : 285.00 W
+ Default Power Limit : N/A
+ GPU UUID : GPU-f82c6825-b07a-785d-2af9-d3dba0c3a800
+ Max Power Limit : 314.00 W
+ Max Power Limit : N/A
+ Min Power Limit : 100.00 W
+ Min Power Limit : N/A
+ Product Name : NVIDIA GeForce RTX 4070 Ti SUPER
+ Requested Power Limit : 285.00 W
+ Requested Power Limit : N/A
+ Serial Number : N/A
+ VBIOS Version : 95.03.45.80.26
+CUDA Version : 13.2
+Driver Version : 595.112.07
