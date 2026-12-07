@@ -1,0 +1,86 @@
+{
+ "batches": {
+  "E2a": {
+   "kept": "cand3_card+gpu",
+   "E": {
+    "alone_gpu": 4.40195897795361,
+    "model_E": 4.757368171433835,
+    "measured": 3.704901317610336
+   },
+   "reps": {
+    "alone_gpu": 5,
+    "model_E": 5,
+    "measured": 5
+   },
+   "ratio_measured_alone": 0.8416483061667868,
+   "ratio_model_alone": 1.0807388699577223,
+   "measured_less_than_model": true,
+   "pilot_cost_J": 3250.144650777706,
+   "break_even_passes": 4662.662553879881
+  },
+  "E2b": {
+   "kept": "cand3_card+gpu",
+   "E": {
+    "alone_gpu": 4.398309916467732,
+    "model_E": 4.846720386917274,
+    "measured": 3.6825690537295226
+   },
+   "reps": {
+    "alone_gpu": 5,
+    "model_E": 5,
+    "measured": 5
+   },
+   "ratio_measured_alone": 0.8372691155622297,
+   "ratio_model_alone": 1.1019506308026739,
+   "measured_less_than_model": true,
+   "pilot_cost_J": 2309.6370270473067,
+   "break_even_passes": 3226.9179353702525
+  },
+  "E2c": {
+   "kept": "cand2_card+gpu",
+   "E": {
+    "alone_gpu": 7.887243119186652,
+    "model_E": 8.326030923628899,
+    "measured": 7.2455187741404075
+   },
+   "reps": {
+    "alone_gpu": 5,
+    "model_E": 5,
+    "measured": 5
+   },
+   "ratio_measured_alone": 0.9186376867875197,
+   "ratio_model_alone": 1.0556325952949064,
+   "measured_less_than_model": true,
+   "pilot_cost_J": -1807.2795117370488,
+   "break_even_passes": -2816.2863473830184
+  },
+  "E2d": {
+   "kept": "alone_gpu",
+   "E": {
+    "alone_gpu": 28.345117540169653,
+    "model_E": 28.362255891270024,
+    "measured": 28.368335569297933
+   },
+   "reps": {
+    "alone_gpu": 5,
+    "model_E": 5,
+    "measured": 5
+   },
+   "ratio_measured_alone": 1.000819119169126,
+   "ratio_model_alone": 1.0006046315057993,
+   "measured_less_than_model": false,
+   "pilot_cost_J": 347.945009711023,
+   "break_even_passes": null
+  }
+ },
+ "HE2a": {
+  "holds": true
+ },
+ "HE2b": {
+  "holds": true
+ },
+ "HE2c": {
+  "count": 3,
+  "holds": true
+ }
+}

@@ -1,0 +1,83 @@
+2026-12-07 07:51:28 E2: batches E2a, E2b, E2c, E2d; prediction sha256 9c54dc143c22863b9fd33dcfb5e1557fb6bf60b90b40ff17b20247ff0e189c73
+2026-12-07 07:51:29 waiting: other processes use 0.0 cores
+2026-12-07 07:53:18 E2a pilot alone_gpu: 3081 passes, T 19.5 ms, E 4.26 J per pass (predicted 18.9 ms, 4.27 J), error max 0.69 eps
+2026-12-07 07:55:06 E2a pilot cand1_card+fcpu+gpu: 3994 passes, T 15.0 ms, E 4.72 J per pass (predicted 12.9 ms, 3.28 J), error max 0.69 eps
+2026-12-07 07:56:48 E2a pilot cand2_fcpu+gpu: 3528 passes, T 17.0 ms, E 5.24 J per pass (predicted 15.4 ms, 3.69 J), error max 0.69 eps
+2026-12-07 07:58:36 E2a pilot cand3_card+gpu: 3762 passes, T 16.0 ms, E 3.70 J per pass (predicted 15.4 ms, 3.80 J), error max 0.69 eps
+2026-12-07 07:58:36 E2a: kept cand3_card+gpu (pilot energies per pass: alone_gpu 4.26 J, cand1_card+fcpu+gpu 4.72 J, cand2_fcpu+gpu 5.24 J, cand3_card+gpu 3.70 J)
+2026-12-07 08:00:16 E2a rep1 alone_gpu (alone_gpu): 3089 passes, T 19.4 ms, E 4.39 J per pass (predicted 18.9 ms, 4.27 J), error max 0.69 eps
+2026-12-07 08:02:06 E2a rep1 model_E (model_E): 3956 passes, T 15.2 ms, E 4.80 J per pass (predicted 12.9 ms, 3.28 J), error max 0.69 eps
+2026-12-07 08:03:55 E2a rep1 measured (cand3_card+gpu): 3756 passes, T 16.0 ms, E 3.70 J per pass (predicted 15.4 ms, 3.80 J), error max 0.69 eps
+2026-12-07 08:05:44 E2a rep2 model_E (model_E): 4104 passes, T 14.6 ms, E 4.64 J per pass (predicted 12.9 ms, 3.28 J), error max 0.69 eps
+2026-12-07 08:07:32 E2a rep2 measured (cand3_card+gpu): 3761 passes, T 16.0 ms, E 3.69 J per pass (predicted 15.4 ms, 3.80 J), error max 0.69 eps
+2026-12-07 08:09:12 E2a rep2 alone_gpu (alone_gpu): 3080 passes, T 19.5 ms, E 4.43 J per pass (predicted 18.9 ms, 4.27 J), error max 0.69 eps
+2026-12-07 08:10:55 E2a rep3 measured (cand3_card+gpu): 3737 passes, T 16.1 ms, E 3.72 J per pass (predicted 15.4 ms, 3.80 J), error max 0.69 eps
+2026-12-07 08:12:35 E2a rep3 alone_gpu (alone_gpu): 3089 passes, T 19.4 ms, E 4.40 J per pass (predicted 18.9 ms, 4.27 J), error max 0.69 eps
+2026-12-07 08:14:24 E2a rep3 model_E (model_E): 3958 passes, T 15.2 ms, E 4.78 J per pass (predicted 12.9 ms, 3.28 J), error max 0.69 eps
+2026-12-07 08:16:05 E2a rep4 alone_gpu (alone_gpu): 3097 passes, T 19.4 ms, E 4.39 J per pass (predicted 18.9 ms, 4.27 J), error max 0.69 eps
+2026-12-07 08:17:48 E2a rep4 model_E (model_E): 3994 passes, T 15.0 ms, E 4.73 J per pass (predicted 12.9 ms, 3.28 J), error max 0.69 eps
+2026-12-07 08:19:36 E2a rep4 measured (cand3_card+gpu): 3754 passes, T 16.0 ms, E 3.70 J per pass (predicted 15.4 ms, 3.80 J), error max 0.69 eps
+2026-12-07 08:21:26 E2a rep5 model_E (model_E): 4002 passes, T 15.0 ms, E 4.76 J per pass (predicted 12.9 ms, 3.28 J), error max 0.69 eps
+2026-12-07 08:23:15 E2a rep5 measured (cand3_card+gpu): 3753 passes, T 16.0 ms, E 3.75 J per pass (predicted 15.4 ms, 3.80 J), error max 0.69 eps
+2026-12-07 08:24:55 E2a rep5 alone_gpu (alone_gpu): 3090 passes, T 19.4 ms, E 4.40 J per pass (predicted 18.9 ms, 4.27 J), error max 0.69 eps
+2026-12-07 08:26:35 E2b pilot alone_gpu: 3097 passes, T 19.4 ms, E 4.38 J per pass (predicted 18.9 ms, 4.27 J), error max 1.52 eps
+2026-12-07 08:28:24 E2b pilot cand1_card+fcpu+gpu: 3953 passes, T 15.2 ms, E 4.81 J per pass (predicted 12.9 ms, 3.28 J), error max 0.68 eps
+2026-12-07 08:30:05 E2b pilot cand2_fcpu+gpu: 3498 passes, T 17.2 ms, E 5.29 J per pass (predicted 15.4 ms, 3.69 J), error max 1.52 eps
+2026-12-07 08:31:53 E2b pilot cand3_card+gpu: 3747 passes, T 16.0 ms, E 3.71 J per pass (predicted 15.4 ms, 3.80 J), error max 1.52 eps
+2026-12-07 08:31:53 E2b: kept cand3_card+gpu (pilot energies per pass: alone_gpu 4.38 J, cand1_card+fcpu+gpu 4.81 J, cand2_fcpu+gpu 5.29 J, cand3_card+gpu 3.71 J)
+2026-12-07 08:33:33 E2b rep1 alone_gpu (alone_gpu): 3085 passes, T 19.5 ms, E 4.40 J per pass (predicted 18.9 ms, 4.27 J), error max 1.52 eps
+2026-12-07 08:35:22 E2b rep1 model_E (model_E): 3848 passes, T 15.6 ms, E 4.90 J per pass (predicted 12.9 ms, 3.28 J), error max 0.68 eps
+2026-12-07 08:37:11 E2b rep1 measured (cand3_card+gpu): 3806 passes, T 15.8 ms, E 3.68 J per pass (predicted 15.4 ms, 3.80 J), error max 1.52 eps
+2026-12-07 08:38:59 E2b rep2 model_E (model_E): 3903 passes, T 15.4 ms, E 4.85 J per pass (predicted 12.9 ms, 3.28 J), error max 0.68 eps
+2026-12-07 08:40:48 E2b rep2 measured (cand3_card+gpu): 3761 passes, T 16.0 ms, E 3.71 J per pass (predicted 15.4 ms, 3.80 J), error max 1.52 eps
+2026-12-07 08:42:28 E2b rep2 alone_gpu (alone_gpu): 3085 passes, T 19.5 ms, E 4.40 J per pass (predicted 18.9 ms, 4.27 J), error max 1.52 eps
+2026-12-07 08:44:11 E2b rep3 measured (cand3_card+gpu): 3793 passes, T 15.8 ms, E 3.67 J per pass (predicted 15.4 ms, 3.80 J), error max 1.52 eps
+2026-12-07 08:45:52 E2b rep3 alone_gpu (alone_gpu): 3086 passes, T 19.4 ms, E 4.41 J per pass (predicted 18.9 ms, 4.27 J), error max 1.52 eps
+2026-12-07 08:47:41 E2b rep3 model_E (model_E): 3918 passes, T 15.3 ms, E 4.85 J per pass (predicted 12.9 ms, 3.28 J), error max 0.68 eps
+2026-12-07 08:49:21 E2b rep4 alone_gpu (alone_gpu): 3093 passes, T 19.4 ms, E 4.39 J per pass (predicted 18.9 ms, 4.27 J), error max 1.52 eps
+2026-12-07 08:51:04 E2b rep4 model_E (model_E): 3904 passes, T 15.4 ms, E 4.82 J per pass (predicted 12.9 ms, 3.28 J), error max 0.68 eps
+2026-12-07 08:52:53 E2b rep4 measured (cand3_card+gpu): 3784 passes, T 15.9 ms, E 3.67 J per pass (predicted 15.4 ms, 3.80 J), error max 1.52 eps
+2026-12-07 08:54:42 E2b rep5 model_E (model_E): 4003 passes, T 15.0 ms, E 4.73 J per pass (predicted 12.9 ms, 3.28 J), error max 0.68 eps
+2026-12-07 08:56:31 E2b rep5 measured (cand3_card+gpu): 3754 passes, T 16.0 ms, E 3.72 J per pass (predicted 15.4 ms, 3.80 J), error max 1.52 eps
+2026-12-07 08:58:11 E2b rep5 alone_gpu (alone_gpu): 3084 passes, T 19.5 ms, E 4.42 J per pass (predicted 18.9 ms, 4.27 J), error max 1.52 eps
+2026-12-07 08:59:48 E2c pilot alone_gpu: 1911 passes, T 31.4 ms, E 7.89 J per pass (predicted 31.1 ms, 7.77 J), error max 1.06 eps
+2026-12-07 09:01:24 E2c pilot cand1_fcpu+gpu: 1895 passes, T 31.7 ms, E 8.32 J per pass (predicted 27.5 ms, 7.15 J), error max 1.06 eps
+2026-12-07 09:03:02 E2c pilot cand2_card+gpu: 2136 passes, T 28.1 ms, E 7.24 J per pass (predicted 27.5 ms, 7.49 J), error max 1.06 eps
+2026-12-07 09:04:41 E2c pilot cand3_gpu+scpu: 2258 passes, T 26.6 ms, E 7.34 J per pass (predicted 27.5 ms, 7.75 J), error max 1.06 eps
+2026-12-07 09:04:41 E2c: kept cand2_card+gpu (pilot energies per pass: alone_gpu 7.89 J, cand1_fcpu+gpu 8.32 J, cand2_card+gpu 7.24 J, cand3_gpu+scpu 7.34 J)
+2026-12-07 09:06:17 E2c rep1 alone_gpu (alone_gpu): 1912 passes, T 31.4 ms, E 7.91 J per pass (predicted 31.1 ms, 7.77 J), error max 1.06 eps
+2026-12-07 09:07:54 E2c rep1 model_E (model_E): 1895 passes, T 31.7 ms, E 8.33 J per pass (predicted 27.5 ms, 7.15 J), error max 1.06 eps
+2026-12-07 09:09:32 E2c rep1 measured (cand2_card+gpu): 2131 passes, T 28.2 ms, E 7.25 J per pass (predicted 27.5 ms, 7.49 J), error max 1.06 eps
+2026-12-07 09:11:08 E2c rep2 model_E (model_E): 1893 passes, T 31.7 ms, E 8.33 J per pass (predicted 27.5 ms, 7.15 J), error max 1.06 eps
+2026-12-07 09:12:46 E2c rep2 measured (cand2_card+gpu): 2131 passes, T 28.2 ms, E 7.24 J per pass (predicted 27.5 ms, 7.49 J), error max 1.06 eps
+2026-12-07 09:14:23 E2c rep2 alone_gpu (alone_gpu): 1919 passes, T 31.3 ms, E 7.87 J per pass (predicted 31.1 ms, 7.77 J), error max 1.06 eps
+2026-12-07 09:16:01 E2c rep3 measured (cand2_card+gpu): 2129 passes, T 28.2 ms, E 7.25 J per pass (predicted 27.5 ms, 7.49 J), error max 1.06 eps
+2026-12-07 09:17:38 E2c rep3 alone_gpu (alone_gpu): 1919 passes, T 31.3 ms, E 7.89 J per pass (predicted 31.1 ms, 7.77 J), error max 1.06 eps
+2026-12-07 09:19:15 E2c rep3 model_E (model_E): 1894 passes, T 31.7 ms, E 8.31 J per pass (predicted 27.5 ms, 7.15 J), error max 1.06 eps
+2026-12-07 09:20:52 E2c rep4 alone_gpu (alone_gpu): 1916 passes, T 31.3 ms, E 7.89 J per pass (predicted 31.1 ms, 7.77 J), error max 1.06 eps
+2026-12-07 09:22:28 E2c rep4 model_E (model_E): 1898 passes, T 31.6 ms, E 8.31 J per pass (predicted 27.5 ms, 7.15 J), error max 1.06 eps
+2026-12-07 09:24:06 E2c rep4 measured (cand2_card+gpu): 2135 passes, T 28.1 ms, E 7.25 J per pass (predicted 27.5 ms, 7.49 J), error max 1.06 eps
+2026-12-07 09:25:43 E2c rep5 model_E (model_E): 1893 passes, T 31.7 ms, E 8.35 J per pass (predicted 27.5 ms, 7.15 J), error max 1.06 eps
+2026-12-07 09:27:21 E2c rep5 measured (cand2_card+gpu): 2134 passes, T 28.1 ms, E 7.23 J per pass (predicted 27.5 ms, 7.49 J), error max 1.06 eps
+2026-12-07 09:28:58 E2c rep5 alone_gpu (alone_gpu): 1916 passes, T 31.3 ms, E 7.87 J per pass (predicted 31.1 ms, 7.77 J), error max 1.06 eps
+2026-12-07 09:30:29 E2d pilot alone_gpu: 560 passes, T 107.3 ms, E 28.22 J per pass (predicted 106.8 ms, 27.36 J), error max 1.69 eps
+2026-12-07 09:32:00 E2d pilot cand1_fcpu+gpu: 572 passes, T 104.9 ms, E 28.36 J per pass (predicted 103.1 ms, 26.75 J), error max 1.69 eps
+2026-12-07 09:33:31 E2d pilot cand2_gpu+scpu: 577 passes, T 104.1 ms, E 28.69 J per pass (predicted 103.1 ms, 27.34 J), error max 1.69 eps
+2026-12-07 09:33:32 E2d: kept alone_gpu (pilot energies per pass: alone_gpu 28.22 J, cand1_fcpu+gpu 28.36 J, cand2_gpu+scpu 28.69 J)
+2026-12-07 09:35:03 E2d rep1 alone_gpu (alone_gpu): 560 passes, T 107.3 ms, E 28.50 J per pass (predicted 106.8 ms, 27.36 J), error max 1.69 eps
+2026-12-07 09:36:34 E2d rep1 model_E (model_E): 574 passes, T 104.6 ms, E 28.49 J per pass (predicted 103.1 ms, 26.75 J), error max 1.69 eps
+2026-12-07 09:38:05 E2d rep1 measured (alone_gpu): 557 passes, T 107.8 ms, E 28.37 J per pass (predicted 106.8 ms, 27.36 J), error max 1.69 eps
+2026-12-07 09:39:37 E2d rep2 model_E (model_E): 572 passes, T 105.0 ms, E 28.29 J per pass (predicted 103.1 ms, 26.75 J), error max 1.69 eps
+2026-12-07 09:41:08 E2d rep2 measured (alone_gpu): 557 passes, T 107.9 ms, E 28.35 J per pass (predicted 106.8 ms, 27.36 J), error max 1.69 eps
+2026-12-07 09:42:40 E2d rep2 alone_gpu (alone_gpu): 560 passes, T 107.2 ms, E 28.24 J per pass (predicted 106.8 ms, 27.36 J), error max 1.69 eps
+2026-12-07 09:44:11 E2d rep3 measured (alone_gpu): 557 passes, T 107.7 ms, E 28.33 J per pass (predicted 106.8 ms, 27.36 J), error max 1.69 eps
+2026-12-07 09:45:42 E2d rep3 alone_gpu (alone_gpu): 560 passes, T 107.3 ms, E 28.46 J per pass (predicted 106.8 ms, 27.36 J), error max 1.69 eps
+2026-12-07 09:47:14 E2d rep3 model_E (model_E): 572 passes, T 105.0 ms, E 28.35 J per pass (predicted 103.1 ms, 26.75 J), error max 1.69 eps
+2026-12-07 09:48:45 E2d rep4 alone_gpu (alone_gpu): 557 passes, T 107.9 ms, E 28.35 J per pass (predicted 106.8 ms, 27.36 J), error max 1.69 eps
+2026-12-07 09:50:16 E2d rep4 model_E (model_E): 567 passes, T 105.8 ms, E 28.42 J per pass (predicted 103.1 ms, 26.75 J), error max 1.69 eps
+2026-12-07 09:51:48 E2d rep4 measured (alone_gpu): 557 passes, T 107.9 ms, E 28.41 J per pass (predicted 106.8 ms, 27.36 J), error max 1.69 eps
+2026-12-07 09:53:20 E2d rep5 model_E (model_E): 572 passes, T 105.0 ms, E 28.36 J per pass (predicted 103.1 ms, 26.75 J), error max 1.69 eps
+2026-12-07 09:54:51 E2d rep5 measured (alone_gpu): 557 passes, T 107.7 ms, E 28.37 J per pass (predicted 106.8 ms, 27.36 J), error max 1.69 eps
+2026-12-07 09:56:22 E2d rep5 alone_gpu (alone_gpu): 557 passes, T 107.8 ms, E 28.29 J per pass (predicted 106.8 ms, 27.36 J), error max 1.69 eps
+75 jobs -> /home/cse/Desktop/Thesis_and_jounal_data/v2_projects/10_Heston_Accuracy/results/e2_summary.csv
+2026-12-07 09:58:42 E2 FINISHED: 60 of 60 arm jobs

@@ -1,0 +1,642 @@
+[2026-12-06 18:45:03] E1 frodo session 2: 320 of 320 jobs left
+[2026-12-06 18:45:03] s2/fpga_xrt/D5_1pct_ft_M192/rep1 (319 left)
+[2026-12-06 18:45:04] waiting: other processes use 0.0 cores
+[2026-12-06 18:45:35]   s2/fpga_xrt/D5_1pct_ft_M192/rep1: 13 runs, 799.813 ms/run, card 34.7 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 18:45:35] s2/native/D5_1pct_ft_M192/rep1 (318 left)
+[2026-12-06 18:45:56]   s2/native/D5_1pct_ft_M192/rep1: 29 runs, 355.828 ms/run, card 21.1 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 18:45:56] s2/fpga_xrt/D5_1pct_qe_M6/rep1 (317 left)
+[2026-12-06 18:46:25]   s2/fpga_xrt/D5_1pct_qe_M6/rep1: 6 runs, 1919.177 ms/run, card 35.9 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 18:46:25] s2/native/D5_1pct_qe_M6/rep1 (316 left)
+[2026-12-06 18:46:46]   s2/native/D5_1pct_qe_M6/rep1: 7 runs, 1503.228 ms/run, card 21.5 W, socket 179 W, server 247 W, ok 1
+[2026-12-06 18:46:46] s2/fpga_xrt/D4_0.3pct_ft_M384/rep1 (315 left)
+[2026-12-06 18:47:13]   s2/fpga_xrt/D4_0.3pct_ft_M384/rep1: 13 runs, 797.458 ms/run, card 35.3 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 18:47:13] s2/native/D4_0.3pct_ft_M384/rep1 (314 left)
+[2026-12-06 18:47:34]   s2/native/D4_0.3pct_ft_M384/rep1: 29 runs, 353.574 ms/run, card 21.2 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 18:47:34] s2/fpga_xrt/D4_0.3pct_qe_M16/rep1 (313 left)
+[2026-12-06 18:48:00]   s2/fpga_xrt/D4_0.3pct_qe_M16/rep1: 6 runs, 1712.358 ms/run, card 43.5 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 18:48:00] s2/native/D4_0.3pct_qe_M16/rep1 (312 left)
+[2026-12-06 18:48:22]   s2/native/D4_0.3pct_qe_M16/rep1: 7 runs, 1527.753 ms/run, card 21.6 W, socket 176 W, server 243 W, ok 1
+[2026-12-06 18:48:22] s2/fpga_xrt/D7_0.4pct_ft_M288/rep1 (311 left)
+[2026-12-06 18:48:49]   s2/fpga_xrt/D7_0.4pct_ft_M288/rep1: 13 runs, 798.186 ms/run, card 35.4 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 18:48:49] s2/native/D7_0.4pct_ft_M288/rep1 (310 left)
+[2026-12-06 18:49:10]   s2/native/D7_0.4pct_ft_M288/rep1: 29 runs, 353.448 ms/run, card 21.3 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 18:49:10] s2/fpga_xrt/D7_0.4pct_qe_M12/rep1 (309 left)
+[2026-12-06 18:49:37]   s2/fpga_xrt/D7_0.4pct_qe_M12/rep1: 6 runs, 1753.861 ms/run, card 43.2 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 18:49:37] s2/native/D7_0.4pct_qe_M12/rep1 (308 left)
+[2026-12-06 18:49:58]   s2/native/D7_0.4pct_qe_M12/rep1: 7 runs, 1536.936 ms/run, card 21.7 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 18:49:58] s2/fpga_xrt/D6_0.4pct_ft_M480/rep1 (307 left)
+[2026-12-06 18:50:24]   s2/fpga_xrt/D6_0.4pct_ft_M480/rep1: 13 runs, 796.857 ms/run, card 35.5 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 18:50:24] s2/native/D6_0.4pct_ft_M480/rep1 (306 left)
+[2026-12-06 18:50:45]   s2/native/D6_0.4pct_ft_M480/rep1: 29 runs, 351.977 ms/run, card 21.4 W, socket 180 W, server 225 W, ok 1
+[2026-12-06 18:50:45] s2/fpga_xrt/D6_0.4pct_qe_M20/rep1 (305 left)
+[2026-12-06 18:51:12]   s2/fpga_xrt/D6_0.4pct_qe_M20/rep1: 6 runs, 1687.570 ms/run, card 41.7 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 18:51:12] s2/native/D6_0.4pct_qe_M20/rep1 (304 left)
+[2026-12-06 18:51:33]   s2/native/D6_0.4pct_qe_M20/rep1: 7 runs, 1509.212 ms/run, card 21.8 W, socket 176 W, server 243 W, ok 1
+[2026-12-06 18:51:33] s2/fpga_xrt/B4_0.3pct_ft_M192/rep1 (303 left)
+[2026-12-06 18:52:00]   s2/fpga_xrt/B4_0.3pct_ft_M192/rep1: 13 runs, 799.756 ms/run, card 35.3 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 18:52:00] s2/native/B4_0.3pct_ft_M192/rep1 (302 left)
+[2026-12-06 18:52:21]   s2/native/B4_0.3pct_ft_M192/rep1: 29 runs, 356.561 ms/run, card 21.5 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 18:52:21] s2/fpga_xrt/B4_0.3pct_qe_M9/rep1 (301 left)
+[2026-12-06 18:52:49]   s2/fpga_xrt/B4_0.3pct_qe_M9/rep1: 6 runs, 1808.860 ms/run, card 43.0 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 18:52:49] s2/native/B4_0.3pct_qe_M9/rep1 (300 left)
+[2026-12-06 18:53:11]   s2/native/B4_0.3pct_qe_M9/rep1: 7 runs, 1569.069 ms/run, card 21.8 W, socket 177 W, server 245 W, ok 1
+[2026-12-06 18:53:11] s2/fpga_xrt/D1_0.7pct_ft_M192/rep1 (299 left)
+[2026-12-06 18:53:39]   s2/fpga_xrt/D1_0.7pct_ft_M192/rep1: 13 runs, 799.857 ms/run, card 35.5 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 18:53:39] s2/native/D1_0.7pct_ft_M192/rep1 (298 left)
+[2026-12-06 18:54:00]   s2/native/D1_0.7pct_ft_M192/rep1: 29 runs, 356.415 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 18:54:00] s2/fpga_xrt/D1_0.7pct_qe_M8/rep1 (297 left)
+[2026-12-06 18:54:28]   s2/fpga_xrt/D1_0.7pct_qe_M8/rep1: 6 runs, 1836.298 ms/run, card 39.7 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 18:54:28] s2/native/D1_0.7pct_qe_M8/rep1 (296 left)
+[2026-12-06 18:54:50]   s2/native/D1_0.7pct_qe_M8/rep1: 7 runs, 1531.840 ms/run, card 21.8 W, socket 177 W, server 245 W, ok 1
+[2026-12-06 18:54:50] s2/fpga_xrt/D8_1pct_ft_M192/rep1 (295 left)
+[2026-12-06 18:55:17]   s2/fpga_xrt/D8_1pct_ft_M192/rep1: 13 runs, 799.865 ms/run, card 35.4 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 18:55:17] s2/native/D8_1pct_ft_M192/rep1 (294 left)
+[2026-12-06 18:55:38]   s2/native/D8_1pct_ft_M192/rep1: 29 runs, 355.391 ms/run, card 21.5 W, socket 180 W, server 227 W, ok 1
+[2026-12-06 18:55:38] s2/fpga_xrt/D8_1pct_qe_M8/rep1 (293 left)
+[2026-12-06 18:56:06]   s2/fpga_xrt/D8_1pct_qe_M8/rep1: 6 runs, 1836.503 ms/run, card 38.5 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 18:56:06] s2/native/D8_1pct_qe_M8/rep1 (292 left)
+[2026-12-06 18:56:27]   s2/native/D8_1pct_qe_M8/rep1: 7 runs, 1517.859 ms/run, card 21.8 W, socket 178 W, server 245 W, ok 1
+[2026-12-06 18:56:27] s2/fpga_xrt/C3_0.5pct_ft_M4608/rep1 (291 left)
+[2026-12-06 18:56:54]   s2/fpga_xrt/C3_0.5pct_ft_M4608/rep1: 13 runs, 795.543 ms/run, card 33.9 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 18:56:54] s2/native/C3_0.5pct_ft_M4608/rep1 (290 left)
+[2026-12-06 18:57:15]   s2/native/C3_0.5pct_ft_M4608/rep1: 29 runs, 349.943 ms/run, card 21.5 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 18:57:15] s2/fpga_xrt/C3_0.5pct_qe_M48/rep1 (289 left)
+[2026-12-06 18:57:43]   s2/fpga_xrt/C3_0.5pct_qe_M48/rep1: 7 runs, 1629.687 ms/run, card 35.7 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 18:57:43] s2/native/C3_0.5pct_qe_M48/rep1 (288 left)
+[2026-12-06 18:58:04]   s2/native/C3_0.5pct_qe_M48/rep1: 7 runs, 1453.821 ms/run, card 21.8 W, socket 175 W, server 243 W, ok 1
+[2026-12-06 18:58:04] s2/fpga_xrt/C1_0.5pct_ft_M2560/rep1 (287 left)
+[2026-12-06 18:58:30]   s2/fpga_xrt/C1_0.5pct_ft_M2560/rep1: 13 runs, 795.224 ms/run, card 33.4 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 18:58:30] s2/native/C1_0.5pct_ft_M2560/rep1 (286 left)
+[2026-12-06 18:58:51]   s2/native/C1_0.5pct_ft_M2560/rep1: 29 runs, 350.167 ms/run, card 21.4 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 18:58:51] s2/fpga_xrt/C1_0.5pct_qe_M30/rep1 (285 left)
+[2026-12-06 18:59:19]   s2/fpga_xrt/C1_0.5pct_qe_M30/rep1: 7 runs, 1654.622 ms/run, card 34.5 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 18:59:19] s2/native/C1_0.5pct_qe_M30/rep1 (284 left)
+[2026-12-06 18:59:41]   s2/native/C1_0.5pct_qe_M30/rep1: 8 runs, 1419.321 ms/run, card 21.7 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 18:59:41] s2/fpga_xrt/B5_0.5pct_ft_M48/rep1 (283 left)
+[2026-12-06 19:00:08]   s2/fpga_xrt/B5_0.5pct_ft_M48/rep1: 13 runs, 814.531 ms/run, card 35.0 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:00:08] s2/native/B5_0.5pct_ft_M48/rep1 (282 left)
+[2026-12-06 19:00:29]   s2/native/B5_0.5pct_ft_M48/rep1: 27 runs, 372.899 ms/run, card 21.4 W, socket 180 W, server 227 W, ok 1
+[2026-12-06 19:00:29] s2/fpga_xrt/B5_0.5pct_qe_M6/rep1 (281 left)
+[2026-12-06 19:00:58]   s2/fpga_xrt/B5_0.5pct_qe_M6/rep1: 6 runs, 1919.149 ms/run, card 43.2 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:00:58] s2/native/B5_0.5pct_qe_M6/rep1 (280 left)
+[2026-12-06 19:01:20]   s2/native/B5_0.5pct_qe_M6/rep1: 7 runs, 1571.329 ms/run, card 21.8 W, socket 178 W, server 245 W, ok 1
+[2026-12-06 19:01:20] s2/fpga_xrt/B7_1pct_ft_M160/rep1 (279 left)
+[2026-12-06 19:01:47]   s2/fpga_xrt/B7_1pct_ft_M160/rep1: 13 runs, 800.672 ms/run, card 35.0 W, socket 52 W, server 100 W, ok 1
+[2026-12-06 19:01:47] s2/native/B7_1pct_ft_M160/rep1 (278 left)
+[2026-12-06 19:02:08]   s2/native/B7_1pct_ft_M160/rep1: 29 runs, 356.586 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 19:02:08] s2/fpga_xrt/B7_1pct_qe_M15/rep1 (277 left)
+[2026-12-06 19:02:35]   s2/fpga_xrt/B7_1pct_qe_M15/rep1: 6 runs, 1720.619 ms/run, card 40.9 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 19:02:35] s2/native/B7_1pct_qe_M15/rep1 (276 left)
+[2026-12-06 19:02:56]   s2/native/B7_1pct_qe_M15/rep1: 7 runs, 1511.331 ms/run, card 21.8 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 19:02:56] s2/fpga_xrt/B3_1pct_ft_M120/rep1 (275 left)
+[2026-12-06 19:03:23]   s2/fpga_xrt/B3_1pct_ft_M120/rep1: 13 runs, 802.669 ms/run, card 35.3 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:03:23] s2/native/B3_1pct_ft_M120/rep1 (274 left)
+[2026-12-06 19:03:44]   s2/native/B3_1pct_ft_M120/rep1: 28 runs, 359.046 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 19:03:44] s2/fpga_xrt/B3_1pct_qe_M10/rep1 (273 left)
+[2026-12-06 19:04:12]   s2/fpga_xrt/B3_1pct_qe_M10/rep1: 6 runs, 1786.847 ms/run, card 40.2 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 19:04:12] s2/native/B3_1pct_qe_M10/rep1 (272 left)
+[2026-12-06 19:04:33]   s2/native/B3_1pct_qe_M10/rep1: 7 runs, 1516.099 ms/run, card 21.8 W, socket 177 W, server 245 W, ok 1
+[2026-12-06 19:04:33] s2/fpga_xrt/A1_0.5pct_ft_M8/rep1 (271 left)
+[2026-12-06 19:05:00]   s2/fpga_xrt/A1_0.5pct_ft_M8/rep1: 11 runs, 913.342 ms/run, card 34.1 W, socket 53 W, server 99 W, ok 1
+[2026-12-06 19:05:00] s2/native/A1_0.5pct_ft_M8/rep1 (270 left)
+[2026-12-06 19:05:21]   s2/native/A1_0.5pct_ft_M8/rep1: 21 runs, 492.280 ms/run, card 21.5 W, socket 180 W, server 233 W, ok 1
+[2026-12-06 19:05:21] s2/fpga_xrt/A1_0.5pct_qe_M3/rep1 (269 left)
+[2026-12-06 19:05:51]   s2/fpga_xrt/A1_0.5pct_qe_M3/rep1: 5 runs, 2249.814 ms/run, card 38.1 W, socket 54 W, server 102 W, ok 1
+[2026-12-06 19:05:51] s2/native/A1_0.5pct_qe_M3/rep1 (268 left)
+[2026-12-06 19:06:12]   s2/native/A1_0.5pct_qe_M3/rep1: 8 runs, 1410.062 ms/run, card 21.8 W, socket 180 W, server 246 W, ok 1
+[2026-12-06 19:06:12] s2/fpga_xrt/A4_0.5pct_ft_M8/rep1 (267 left)
+[2026-12-06 19:06:39]   s2/fpga_xrt/A4_0.5pct_ft_M8/rep1: 11 runs, 913.225 ms/run, card 34.3 W, socket 51 W, server 97 W, ok 1
+[2026-12-06 19:06:39] s2/native/A4_0.5pct_ft_M8/rep1 (266 left)
+[2026-12-06 19:07:00]   s2/native/A4_0.5pct_ft_M8/rep1: 21 runs, 494.956 ms/run, card 21.5 W, socket 180 W, server 234 W, ok 1
+[2026-12-06 19:07:00] s2/fpga_xrt/A4_0.5pct_qe_M4/rep1 (265 left)
+[2026-12-06 19:07:27]   s2/fpga_xrt/A4_0.5pct_qe_M4/rep1: 5 runs, 2084.484 ms/run, card 40.1 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:07:27] s2/native/A4_0.5pct_qe_M4/rep1 (264 left)
+[2026-12-06 19:07:49]   s2/native/A4_0.5pct_qe_M4/rep1: 8 runs, 1287.283 ms/run, card 21.9 W, socket 180 W, server 247 W, ok 1
+[2026-12-06 19:07:49] s2/fpga_xrt/E2_0.4pct_ft_M12/rep1 (263 left)
+[2026-12-06 19:08:16]   s2/fpga_xrt/E2_0.4pct_ft_M12/rep1: 12 runs, 873.765 ms/run, card 34.6 W, socket 54 W, server 101 W, ok 1
+[2026-12-06 19:08:16] s2/native/E2_0.4pct_ft_M12/rep1 (262 left)
+[2026-12-06 19:08:37]   s2/native/E2_0.4pct_ft_M12/rep1: 23 runs, 442.825 ms/run, card 21.5 W, socket 180 W, server 231 W, ok 1
+[2026-12-06 19:08:37] s2/fpga_xrt/E2_0.4pct_qe_M12/rep1 (261 left)
+[2026-12-06 19:09:04]   s2/fpga_xrt/E2_0.4pct_qe_M12/rep1: 6 runs, 1753.711 ms/run, card 45.2 W, socket 55 W, server 104 W, ok 1
+[2026-12-06 19:09:04] s2/native/E2_0.4pct_qe_M12/rep1 (260 left)
+[2026-12-06 19:09:26]   s2/native/E2_0.4pct_qe_M12/rep1: 9 runs, 1121.661 ms/run, card 21.9 W, socket 179 W, server 247 W, ok 1
+[2026-12-06 19:09:26] s2/fpga_xrt/E6_0.4pct_ft_M9/rep1 (259 left)
+[2026-12-06 19:09:53]   s2/fpga_xrt/E6_0.4pct_ft_M9/rep1: 12 runs, 900.219 ms/run, card 34.5 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:09:53] s2/native/E6_0.4pct_ft_M9/rep1 (258 left)
+[2026-12-06 19:10:13]   s2/native/E6_0.4pct_ft_M9/rep1: 21 runs, 477.355 ms/run, card 21.5 W, socket 180 W, server 232 W, ok 1
+[2026-12-06 19:10:13] s2/fpga_xrt/E6_0.4pct_qe_M9/rep1 (257 left)
+[2026-12-06 19:10:40]   s2/fpga_xrt/E6_0.4pct_qe_M9/rep1: 6 runs, 1808.951 ms/run, card 44.3 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:10:40] s2/native/E6_0.4pct_qe_M9/rep1 (256 left)
+[2026-12-06 19:11:02]   s2/native/E6_0.4pct_qe_M9/rep1: 9 runs, 1163.614 ms/run, card 21.9 W, socket 180 W, server 247 W, ok 1
+[2026-12-06 19:11:02] s2/fpga_xrt/D5_1pct_ft_M192/rep2 (255 left)
+[2026-12-06 19:11:28]   s2/fpga_xrt/D5_1pct_ft_M192/rep2: 13 runs, 799.814 ms/run, card 35.3 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:11:28] s2/native/D5_1pct_ft_M192/rep2 (254 left)
+[2026-12-06 19:11:49]   s2/native/D5_1pct_ft_M192/rep2: 29 runs, 356.444 ms/run, card 21.6 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 19:11:49] s2/fpga_xrt/D5_1pct_qe_M6/rep2 (253 left)
+[2026-12-06 19:12:18]   s2/fpga_xrt/D5_1pct_qe_M6/rep2: 6 runs, 1919.081 ms/run, card 36.4 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:12:18] s2/native/D5_1pct_qe_M6/rep2 (252 left)
+[2026-12-06 19:12:39]   s2/native/D5_1pct_qe_M6/rep2: 7 runs, 1503.055 ms/run, card 21.9 W, socket 179 W, server 247 W, ok 1
+[2026-12-06 19:12:39] s2/fpga_xrt/D4_0.3pct_ft_M384/rep2 (251 left)
+[2026-12-06 19:13:05]   s2/fpga_xrt/D4_0.3pct_ft_M384/rep2: 13 runs, 797.480 ms/run, card 35.7 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:13:05] s2/native/D4_0.3pct_ft_M384/rep2 (250 left)
+[2026-12-06 19:13:26]   s2/native/D4_0.3pct_ft_M384/rep2: 29 runs, 353.089 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 19:13:26] s2/fpga_xrt/D4_0.3pct_qe_M16/rep2 (249 left)
+[2026-12-06 19:13:53]   s2/fpga_xrt/D4_0.3pct_qe_M16/rep2: 6 runs, 1712.438 ms/run, card 43.9 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 19:13:53] s2/native/D4_0.3pct_qe_M16/rep2 (248 left)
+[2026-12-06 19:14:14]   s2/native/D4_0.3pct_qe_M16/rep2: 7 runs, 1529.338 ms/run, card 21.9 W, socket 176 W, server 243 W, ok 1
+[2026-12-06 19:14:14] s2/fpga_xrt/D7_0.4pct_ft_M288/rep2 (247 left)
+[2026-12-06 19:14:41]   s2/fpga_xrt/D7_0.4pct_ft_M288/rep2: 13 runs, 797.983 ms/run, card 35.7 W, socket 60 W, server 113 W, ok 1
+[2026-12-06 19:14:41] s2/native/D7_0.4pct_ft_M288/rep2 (246 left)
+[2026-12-06 19:15:01]   s2/native/D7_0.4pct_ft_M288/rep2: 29 runs, 353.568 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 19:15:01] s2/fpga_xrt/D7_0.4pct_qe_M12/rep2 (245 left)
+[2026-12-06 19:15:29]   s2/fpga_xrt/D7_0.4pct_qe_M12/rep2: 6 runs, 1753.847 ms/run, card 43.5 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:15:29] s2/native/D7_0.4pct_qe_M12/rep2 (244 left)
+[2026-12-06 19:15:50]   s2/native/D7_0.4pct_qe_M12/rep2: 7 runs, 1537.364 ms/run, card 21.9 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 19:15:50] s2/fpga_xrt/D6_0.4pct_ft_M480/rep2 (243 left)
+[2026-12-06 19:16:17]   s2/fpga_xrt/D6_0.4pct_ft_M480/rep2: 13 runs, 796.635 ms/run, card 35.7 W, socket 51 W, server 95 W, ok 1
+[2026-12-06 19:16:17] s2/native/D6_0.4pct_ft_M480/rep2 (242 left)
+[2026-12-06 19:16:38]   s2/native/D6_0.4pct_ft_M480/rep2: 29 runs, 352.034 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 19:16:38] s2/fpga_xrt/D6_0.4pct_qe_M20/rep2 (241 left)
+[2026-12-06 19:17:05]   s2/fpga_xrt/D6_0.4pct_qe_M20/rep2: 6 runs, 1687.659 ms/run, card 41.9 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:17:05] s2/native/D6_0.4pct_qe_M20/rep2 (240 left)
+[2026-12-06 19:17:26]   s2/native/D6_0.4pct_qe_M20/rep2: 7 runs, 1509.154 ms/run, card 21.9 W, socket 176 W, server 243 W, ok 1
+[2026-12-06 19:17:26] s2/fpga_xrt/B4_0.3pct_ft_M192/rep2 (239 left)
+[2026-12-06 19:17:53]   s2/fpga_xrt/B4_0.3pct_ft_M192/rep2: 13 runs, 799.901 ms/run, card 35.4 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:17:53] s2/native/B4_0.3pct_ft_M192/rep2 (238 left)
+[2026-12-06 19:18:14]   s2/native/B4_0.3pct_ft_M192/rep2: 29 runs, 356.501 ms/run, card 21.5 W, socket 180 W, server 227 W, ok 1
+[2026-12-06 19:18:14] s2/fpga_xrt/B4_0.3pct_qe_M9/rep2 (237 left)
+[2026-12-06 19:18:43]   s2/fpga_xrt/B4_0.3pct_qe_M9/rep2: 6 runs, 1808.894 ms/run, card 43.1 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:18:43] s2/native/B4_0.3pct_qe_M9/rep2 (236 left)
+[2026-12-06 19:19:04]   s2/native/B4_0.3pct_qe_M9/rep2: 7 runs, 1567.804 ms/run, card 21.9 W, socket 177 W, server 245 W, ok 1
+[2026-12-06 19:19:04] s2/fpga_xrt/D1_0.7pct_ft_M192/rep2 (235 left)
+[2026-12-06 19:19:31]   s2/fpga_xrt/D1_0.7pct_ft_M192/rep2: 13 runs, 799.773 ms/run, card 35.6 W, socket 52 W, server 97 W, ok 1
+[2026-12-06 19:19:31] s2/native/D1_0.7pct_ft_M192/rep2 (234 left)
+[2026-12-06 19:19:52]   s2/native/D1_0.7pct_ft_M192/rep2: 29 runs, 355.664 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 19:19:52] s2/fpga_xrt/D1_0.7pct_qe_M8/rep2 (233 left)
+[2026-12-06 19:20:20]   s2/fpga_xrt/D1_0.7pct_qe_M8/rep2: 6 runs, 1836.319 ms/run, card 39.8 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:20:20] s2/native/D1_0.7pct_qe_M8/rep2 (232 left)
+[2026-12-06 19:20:42]   s2/native/D1_0.7pct_qe_M8/rep2: 7 runs, 1531.697 ms/run, card 21.9 W, socket 177 W, server 245 W, ok 1
+[2026-12-06 19:20:42] s2/fpga_xrt/D8_1pct_ft_M192/rep2 (231 left)
+[2026-12-06 19:21:09]   s2/fpga_xrt/D8_1pct_ft_M192/rep2: 13 runs, 799.859 ms/run, card 35.5 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:21:09] s2/native/D8_1pct_ft_M192/rep2 (230 left)
+[2026-12-06 19:21:30]   s2/native/D8_1pct_ft_M192/rep2: 29 runs, 355.452 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 19:21:30] s2/fpga_xrt/D8_1pct_qe_M8/rep2 (229 left)
+[2026-12-06 19:21:58]   s2/fpga_xrt/D8_1pct_qe_M8/rep2: 6 runs, 1836.411 ms/run, card 38.6 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 19:21:58] s2/native/D8_1pct_qe_M8/rep2 (228 left)
+[2026-12-06 19:22:19]   s2/native/D8_1pct_qe_M8/rep2: 7 runs, 1517.740 ms/run, card 21.8 W, socket 178 W, server 245 W, ok 1
+[2026-12-06 19:22:19] s2/fpga_xrt/C3_0.5pct_ft_M4608/rep2 (227 left)
+[2026-12-06 19:22:46]   s2/fpga_xrt/C3_0.5pct_ft_M4608/rep2: 13 runs, 795.622 ms/run, card 33.9 W, socket 52 W, server 98 W, ok 1
+[2026-12-06 19:22:46] s2/native/C3_0.5pct_ft_M4608/rep2 (226 left)
+[2026-12-06 19:23:07]   s2/native/C3_0.5pct_ft_M4608/rep2: 29 runs, 352.017 ms/run, card 21.5 W, socket 180 W, server 232 W, ok 1
+[2026-12-06 19:23:07] s2/fpga_xrt/C3_0.5pct_qe_M48/rep2 (225 left)
+[2026-12-06 19:23:35]   s2/fpga_xrt/C3_0.5pct_qe_M48/rep2: 7 runs, 1629.848 ms/run, card 35.7 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 19:23:35] s2/native/C3_0.5pct_qe_M48/rep2 (224 left)
+[2026-12-06 19:23:56]   s2/native/C3_0.5pct_qe_M48/rep2: 7 runs, 1451.814 ms/run, card 21.8 W, socket 175 W, server 243 W, ok 1
+[2026-12-06 19:23:56] s2/fpga_xrt/C1_0.5pct_ft_M2560/rep2 (223 left)
+[2026-12-06 19:24:23]   s2/fpga_xrt/C1_0.5pct_ft_M2560/rep2: 13 runs, 795.249 ms/run, card 33.4 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 19:24:23] s2/native/C1_0.5pct_ft_M2560/rep2 (222 left)
+[2026-12-06 19:24:43]   s2/native/C1_0.5pct_ft_M2560/rep2: 29 runs, 350.062 ms/run, card 21.4 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 19:24:43] s2/fpga_xrt/C1_0.5pct_qe_M30/rep2 (221 left)
+[2026-12-06 19:25:12]   s2/fpga_xrt/C1_0.5pct_qe_M30/rep2: 7 runs, 1654.516 ms/run, card 34.5 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 19:25:12] s2/native/C1_0.5pct_qe_M30/rep2 (220 left)
+[2026-12-06 19:25:33]   s2/native/C1_0.5pct_qe_M30/rep2: 8 runs, 1418.786 ms/run, card 21.8 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 19:25:33] s2/fpga_xrt/B5_0.5pct_ft_M48/rep2 (219 left)
+[2026-12-06 19:26:01]   s2/fpga_xrt/B5_0.5pct_ft_M48/rep2: 13 runs, 814.579 ms/run, card 35.1 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 19:26:01] s2/native/B5_0.5pct_ft_M48/rep2 (218 left)
+[2026-12-06 19:26:21]   s2/native/B5_0.5pct_ft_M48/rep2: 27 runs, 372.892 ms/run, card 21.4 W, socket 180 W, server 225 W, ok 1
+[2026-12-06 19:26:21] s2/fpga_xrt/B5_0.5pct_qe_M6/rep2 (217 left)
+[2026-12-06 19:26:50]   s2/fpga_xrt/B5_0.5pct_qe_M6/rep2: 6 runs, 1919.057 ms/run, card 43.2 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 19:26:50] s2/native/B5_0.5pct_qe_M6/rep2 (216 left)
+[2026-12-06 19:27:12]   s2/native/B5_0.5pct_qe_M6/rep2: 7 runs, 1571.208 ms/run, card 21.8 W, socket 178 W, server 245 W, ok 1
+[2026-12-06 19:27:12] s2/fpga_xrt/B7_1pct_ft_M160/rep2 (215 left)
+[2026-12-06 19:27:39]   s2/fpga_xrt/B7_1pct_ft_M160/rep2: 13 runs, 800.822 ms/run, card 35.0 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 19:27:39] s2/native/B7_1pct_ft_M160/rep2 (214 left)
+[2026-12-06 19:28:00]   s2/native/B7_1pct_ft_M160/rep2: 29 runs, 356.415 ms/run, card 21.5 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 19:28:00] s2/fpga_xrt/B7_1pct_qe_M15/rep2 (213 left)
+[2026-12-06 19:28:27]   s2/fpga_xrt/B7_1pct_qe_M15/rep2: 6 runs, 1720.724 ms/run, card 40.9 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 19:28:27] s2/native/B7_1pct_qe_M15/rep2 (212 left)
+[2026-12-06 19:28:48]   s2/native/B7_1pct_qe_M15/rep2: 7 runs, 1510.584 ms/run, card 21.8 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 19:28:48] s2/fpga_xrt/B3_1pct_ft_M120/rep2 (211 left)
+[2026-12-06 19:29:15]   s2/fpga_xrt/B3_1pct_ft_M120/rep2: 13 runs, 802.586 ms/run, card 35.3 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 19:29:15] s2/native/B3_1pct_ft_M120/rep2 (210 left)
+[2026-12-06 19:29:36]   s2/native/B3_1pct_ft_M120/rep2: 28 runs, 358.972 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 19:29:36] s2/fpga_xrt/B3_1pct_qe_M10/rep2 (209 left)
+[2026-12-06 19:30:04]   s2/fpga_xrt/B3_1pct_qe_M10/rep2: 6 runs, 1786.857 ms/run, card 40.2 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 19:30:04] s2/native/B3_1pct_qe_M10/rep2 (208 left)
+[2026-12-06 19:30:25]   s2/native/B3_1pct_qe_M10/rep2: 7 runs, 1514.133 ms/run, card 21.8 W, socket 177 W, server 245 W, ok 1
+[2026-12-06 19:30:25] s2/fpga_xrt/A1_0.5pct_ft_M8/rep2 (207 left)
+[2026-12-06 19:30:52]   s2/fpga_xrt/A1_0.5pct_ft_M8/rep2: 11 runs, 913.325 ms/run, card 34.0 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 19:30:52] s2/native/A1_0.5pct_ft_M8/rep2 (206 left)
+[2026-12-06 19:31:13]   s2/native/A1_0.5pct_ft_M8/rep2: 21 runs, 488.672 ms/run, card 21.5 W, socket 180 W, server 232 W, ok 1
+[2026-12-06 19:31:13] s2/fpga_xrt/A1_0.5pct_qe_M3/rep2 (205 left)
+[2026-12-06 19:31:42]   s2/fpga_xrt/A1_0.5pct_qe_M3/rep2: 5 runs, 2249.896 ms/run, card 38.1 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:31:42] s2/native/A1_0.5pct_qe_M3/rep2 (204 left)
+[2026-12-06 19:32:04]   s2/native/A1_0.5pct_qe_M3/rep2: 8 runs, 1406.838 ms/run, card 21.8 W, socket 180 W, server 246 W, ok 1
+[2026-12-06 19:32:04] s2/fpga_xrt/A4_0.5pct_ft_M8/rep2 (203 left)
+[2026-12-06 19:32:31]   s2/fpga_xrt/A4_0.5pct_ft_M8/rep2: 11 runs, 913.301 ms/run, card 34.3 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 19:32:31] s2/native/A4_0.5pct_ft_M8/rep2 (202 left)
+[2026-12-06 19:32:52]   s2/native/A4_0.5pct_ft_M8/rep2: 21 runs, 489.012 ms/run, card 21.5 W, socket 180 W, server 231 W, ok 1
+[2026-12-06 19:32:52] s2/fpga_xrt/A4_0.5pct_qe_M4/rep2 (201 left)
+[2026-12-06 19:33:20]   s2/fpga_xrt/A4_0.5pct_qe_M4/rep2: 5 runs, 2084.547 ms/run, card 40.0 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 19:33:20] s2/native/A4_0.5pct_qe_M4/rep2 (200 left)
+[2026-12-06 19:33:42]   s2/native/A4_0.5pct_qe_M4/rep2: 8 runs, 1284.464 ms/run, card 21.8 W, socket 180 W, server 247 W, ok 1
+[2026-12-06 19:33:42] s2/fpga_xrt/E2_0.4pct_ft_M12/rep2 (199 left)
+[2026-12-06 19:34:09]   s2/fpga_xrt/E2_0.4pct_ft_M12/rep2: 12 runs, 873.810 ms/run, card 34.6 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 19:34:09] s2/native/E2_0.4pct_ft_M12/rep2 (198 left)
+[2026-12-06 19:34:30]   s2/native/E2_0.4pct_ft_M12/rep2: 23 runs, 453.005 ms/run, card 21.5 W, socket 180 W, server 235 W, ok 1
+[2026-12-06 19:34:30] s2/fpga_xrt/E2_0.4pct_qe_M12/rep2 (197 left)
+[2026-12-06 19:34:58]   s2/fpga_xrt/E2_0.4pct_qe_M12/rep2: 6 runs, 1753.871 ms/run, card 45.2 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 19:34:58] s2/native/E2_0.4pct_qe_M12/rep2 (196 left)
+[2026-12-06 19:35:19]   s2/native/E2_0.4pct_qe_M12/rep2: 9 runs, 1121.407 ms/run, card 21.9 W, socket 179 W, server 247 W, ok 1
+[2026-12-06 19:35:19] s2/fpga_xrt/E6_0.4pct_ft_M9/rep2 (195 left)
+[2026-12-06 19:35:47]   s2/fpga_xrt/E6_0.4pct_ft_M9/rep2: 12 runs, 900.167 ms/run, card 34.5 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:35:47] s2/native/E6_0.4pct_ft_M9/rep2 (194 left)
+[2026-12-06 19:36:08]   s2/native/E6_0.4pct_ft_M9/rep2: 22 runs, 473.954 ms/run, card 21.5 W, socket 180 W, server 231 W, ok 1
+[2026-12-06 19:36:08] s2/fpga_xrt/E6_0.4pct_qe_M9/rep2 (193 left)
+[2026-12-06 19:36:36]   s2/fpga_xrt/E6_0.4pct_qe_M9/rep2: 6 runs, 1808.975 ms/run, card 44.3 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 19:36:36] s2/native/E6_0.4pct_qe_M9/rep2 (192 left)
+[2026-12-06 19:36:57]   s2/native/E6_0.4pct_qe_M9/rep2: 9 runs, 1161.486 ms/run, card 21.9 W, socket 180 W, server 247 W, ok 1
+[2026-12-06 19:36:57] s2/fpga_xrt/D5_1pct_ft_M192/rep3 (191 left)
+[2026-12-06 19:37:24]   s2/fpga_xrt/D5_1pct_ft_M192/rep3: 13 runs, 799.656 ms/run, card 35.3 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:37:24] s2/native/D5_1pct_ft_M192/rep3 (190 left)
+[2026-12-06 19:37:45]   s2/native/D5_1pct_ft_M192/rep3: 29 runs, 356.577 ms/run, card 21.5 W, socket 180 W, server 227 W, ok 1
+[2026-12-06 19:37:45] s2/fpga_xrt/D5_1pct_qe_M6/rep3 (189 left)
+[2026-12-06 19:38:14]   s2/fpga_xrt/D5_1pct_qe_M6/rep3: 6 runs, 1919.074 ms/run, card 36.4 W, socket 54 W, server 102 W, ok 1
+[2026-12-06 19:38:14] s2/native/D5_1pct_qe_M6/rep3 (188 left)
+[2026-12-06 19:38:35]   s2/native/D5_1pct_qe_M6/rep3: 7 runs, 1506.885 ms/run, card 21.8 W, socket 179 W, server 246 W, ok 1
+[2026-12-06 19:38:35] s2/fpga_xrt/D4_0.3pct_ft_M384/rep3 (187 left)
+[2026-12-06 19:39:02]   s2/fpga_xrt/D4_0.3pct_ft_M384/rep3: 13 runs, 797.375 ms/run, card 35.7 W, socket 55 W, server 103 W, ok 1
+[2026-12-06 19:39:02] s2/native/D4_0.3pct_ft_M384/rep3 (186 left)
+[2026-12-06 19:39:23]   s2/native/D4_0.3pct_ft_M384/rep3: 29 runs, 352.365 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 19:39:23] s2/fpga_xrt/D4_0.3pct_qe_M16/rep3 (185 left)
+[2026-12-06 19:39:50]   s2/fpga_xrt/D4_0.3pct_qe_M16/rep3: 6 runs, 1712.455 ms/run, card 43.9 W, socket 51 W, server 97 W, ok 1
+[2026-12-06 19:39:50] s2/native/D4_0.3pct_qe_M16/rep3 (184 left)
+[2026-12-06 19:40:12]   s2/native/D4_0.3pct_qe_M16/rep3: 7 runs, 1526.144 ms/run, card 21.9 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 19:40:12] s2/fpga_xrt/D7_0.4pct_ft_M288/rep3 (183 left)
+[2026-12-06 19:40:39]   s2/fpga_xrt/D7_0.4pct_ft_M288/rep3: 13 runs, 798.024 ms/run, card 35.7 W, socket 50 W, server 96 W, ok 1
+[2026-12-06 19:40:39] s2/native/D7_0.4pct_ft_M288/rep3 (182 left)
+[2026-12-06 19:40:59]   s2/native/D7_0.4pct_ft_M288/rep3: 29 runs, 353.303 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 19:40:59] s2/fpga_xrt/D7_0.4pct_qe_M12/rep3 (181 left)
+[2026-12-06 19:41:27]   s2/fpga_xrt/D7_0.4pct_qe_M12/rep3: 6 runs, 1753.864 ms/run, card 43.5 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 19:41:27] s2/native/D7_0.4pct_qe_M12/rep3 (180 left)
+[2026-12-06 19:41:48]   s2/native/D7_0.4pct_qe_M12/rep3: 7 runs, 1536.633 ms/run, card 21.9 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 19:41:48] s2/fpga_xrt/D6_0.4pct_ft_M480/rep3 (179 left)
+[2026-12-06 19:42:15]   s2/fpga_xrt/D6_0.4pct_ft_M480/rep3: 13 runs, 796.872 ms/run, card 35.7 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:42:15] s2/native/D6_0.4pct_ft_M480/rep3 (178 left)
+[2026-12-06 19:42:36]   s2/native/D6_0.4pct_ft_M480/rep3: 29 runs, 351.835 ms/run, card 21.5 W, socket 180 W, server 224 W, ok 1
+[2026-12-06 19:42:36] s2/fpga_xrt/D6_0.4pct_qe_M20/rep3 (177 left)
+[2026-12-06 19:43:03]   s2/fpga_xrt/D6_0.4pct_qe_M20/rep3: 6 runs, 1687.588 ms/run, card 41.8 W, socket 51 W, server 96 W, ok 1
+[2026-12-06 19:43:03] s2/native/D6_0.4pct_qe_M20/rep3 (176 left)
+[2026-12-06 19:43:24]   s2/native/D6_0.4pct_qe_M20/rep3: 7 runs, 1507.224 ms/run, card 21.9 W, socket 176 W, server 243 W, ok 1
+[2026-12-06 19:43:24] s2/fpga_xrt/B4_0.3pct_ft_M192/rep3 (175 left)
+[2026-12-06 19:43:51]   s2/fpga_xrt/B4_0.3pct_ft_M192/rep3: 13 runs, 799.726 ms/run, card 35.4 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:43:51] s2/native/B4_0.3pct_ft_M192/rep3 (174 left)
+[2026-12-06 19:44:12]   s2/native/B4_0.3pct_ft_M192/rep3: 29 runs, 355.504 ms/run, card 21.5 W, socket 180 W, server 227 W, ok 1
+[2026-12-06 19:44:12] s2/fpga_xrt/B4_0.3pct_qe_M9/rep3 (173 left)
+[2026-12-06 19:44:40]   s2/fpga_xrt/B4_0.3pct_qe_M9/rep3: 6 runs, 1808.917 ms/run, card 43.1 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:44:40] s2/native/B4_0.3pct_qe_M9/rep3 (172 left)
+[2026-12-06 19:45:02]   s2/native/B4_0.3pct_qe_M9/rep3: 7 runs, 1564.878 ms/run, card 21.9 W, socket 177 W, server 245 W, ok 1
+[2026-12-06 19:45:02] s2/fpga_xrt/D1_0.7pct_ft_M192/rep3 (171 left)
+[2026-12-06 19:45:29]   s2/fpga_xrt/D1_0.7pct_ft_M192/rep3: 13 runs, 799.761 ms/run, card 35.5 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 19:45:29] s2/native/D1_0.7pct_ft_M192/rep3 (170 left)
+[2026-12-06 19:45:50]   s2/native/D1_0.7pct_ft_M192/rep3: 29 runs, 355.473 ms/run, card 21.5 W, socket 180 W, server 227 W, ok 1
+[2026-12-06 19:45:50] s2/fpga_xrt/D1_0.7pct_qe_M8/rep3 (169 left)
+[2026-12-06 19:46:18]   s2/fpga_xrt/D1_0.7pct_qe_M8/rep3: 6 runs, 1836.492 ms/run, card 39.7 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 19:46:18] s2/native/D1_0.7pct_qe_M8/rep3 (168 left)
+[2026-12-06 19:46:39]   s2/native/D1_0.7pct_qe_M8/rep3: 7 runs, 1528.780 ms/run, card 21.9 W, socket 178 W, server 245 W, ok 1
+[2026-12-06 19:46:39] s2/fpga_xrt/D8_1pct_ft_M192/rep3 (167 left)
+[2026-12-06 19:47:06]   s2/fpga_xrt/D8_1pct_ft_M192/rep3: 13 runs, 799.689 ms/run, card 35.4 W, socket 50 W, server 96 W, ok 1
+[2026-12-06 19:47:06] s2/native/D8_1pct_ft_M192/rep3 (166 left)
+[2026-12-06 19:47:27]   s2/native/D8_1pct_ft_M192/rep3: 29 runs, 355.452 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 19:47:27] s2/fpga_xrt/D8_1pct_qe_M8/rep3 (165 left)
+[2026-12-06 19:47:56]   s2/fpga_xrt/D8_1pct_qe_M8/rep3: 6 runs, 1836.352 ms/run, card 38.5 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:47:56] s2/native/D8_1pct_qe_M8/rep3 (164 left)
+[2026-12-06 19:48:17]   s2/native/D8_1pct_qe_M8/rep3: 7 runs, 1520.818 ms/run, card 21.8 W, socket 178 W, server 245 W, ok 1
+[2026-12-06 19:48:17] s2/fpga_xrt/C3_0.5pct_ft_M4608/rep3 (163 left)
+[2026-12-06 19:48:44]   s2/fpga_xrt/C3_0.5pct_ft_M4608/rep3: 13 runs, 795.558 ms/run, card 33.9 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:48:44] s2/native/C3_0.5pct_ft_M4608/rep3 (162 left)
+[2026-12-06 19:49:05]   s2/native/C3_0.5pct_ft_M4608/rep3: 29 runs, 351.711 ms/run, card 21.5 W, socket 180 W, server 227 W, ok 1
+[2026-12-06 19:49:05] s2/fpga_xrt/C3_0.5pct_qe_M48/rep3 (161 left)
+[2026-12-06 19:49:32]   s2/fpga_xrt/C3_0.5pct_qe_M48/rep3: 7 runs, 1629.756 ms/run, card 35.7 W, socket 51 W, server 97 W, ok 1
+[2026-12-06 19:49:32] s2/native/C3_0.5pct_qe_M48/rep3 (160 left)
+[2026-12-06 19:49:53]   s2/native/C3_0.5pct_qe_M48/rep3: 7 runs, 1451.617 ms/run, card 21.8 W, socket 175 W, server 243 W, ok 1
+[2026-12-06 19:49:53] s2/fpga_xrt/C1_0.5pct_ft_M2560/rep3 (159 left)
+[2026-12-06 19:50:19]   s2/fpga_xrt/C1_0.5pct_ft_M2560/rep3: 13 runs, 795.154 ms/run, card 33.4 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 19:50:19] s2/native/C1_0.5pct_ft_M2560/rep3 (158 left)
+[2026-12-06 19:50:40]   s2/native/C1_0.5pct_ft_M2560/rep3: 29 runs, 350.243 ms/run, card 21.4 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 19:50:40] s2/fpga_xrt/C1_0.5pct_qe_M30/rep3 (157 left)
+[2026-12-06 19:51:09]   s2/fpga_xrt/C1_0.5pct_qe_M30/rep3: 7 runs, 1654.555 ms/run, card 34.5 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:51:09] s2/native/C1_0.5pct_qe_M30/rep3 (156 left)
+[2026-12-06 19:51:30]   s2/native/C1_0.5pct_qe_M30/rep3: 8 runs, 1420.489 ms/run, card 21.7 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 19:51:30] s2/fpga_xrt/B5_0.5pct_ft_M48/rep3 (155 left)
+[2026-12-06 19:51:58]   s2/fpga_xrt/B5_0.5pct_ft_M48/rep3: 13 runs, 814.476 ms/run, card 35.0 W, socket 51 W, server 96 W, ok 1
+[2026-12-06 19:51:58] s2/native/B5_0.5pct_ft_M48/rep3 (154 left)
+[2026-12-06 19:52:19]   s2/native/B5_0.5pct_ft_M48/rep3: 27 runs, 372.959 ms/run, card 21.4 W, socket 180 W, server 227 W, ok 1
+[2026-12-06 19:52:19] s2/fpga_xrt/B5_0.5pct_qe_M6/rep3 (153 left)
+[2026-12-06 19:52:48]   s2/fpga_xrt/B5_0.5pct_qe_M6/rep3: 6 runs, 1919.121 ms/run, card 43.2 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 19:52:48] s2/native/B5_0.5pct_qe_M6/rep3 (152 left)
+[2026-12-06 19:53:09]   s2/native/B5_0.5pct_qe_M6/rep3: 7 runs, 1571.547 ms/run, card 21.8 W, socket 178 W, server 247 W, ok 1
+[2026-12-06 19:53:09] s2/fpga_xrt/B7_1pct_ft_M160/rep3 (151 left)
+[2026-12-06 19:53:37]   s2/fpga_xrt/B7_1pct_ft_M160/rep3: 13 runs, 800.823 ms/run, card 35.0 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 19:53:37] s2/native/B7_1pct_ft_M160/rep3 (150 left)
+[2026-12-06 19:53:57]   s2/native/B7_1pct_ft_M160/rep3: 29 runs, 356.870 ms/run, card 21.5 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 19:53:57] s2/fpga_xrt/B7_1pct_qe_M15/rep3 (149 left)
+[2026-12-06 19:54:25]   s2/fpga_xrt/B7_1pct_qe_M15/rep3: 6 runs, 1720.580 ms/run, card 40.9 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 19:54:25] s2/native/B7_1pct_qe_M15/rep3 (148 left)
+[2026-12-06 19:54:46]   s2/native/B7_1pct_qe_M15/rep3: 7 runs, 1511.413 ms/run, card 21.8 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 19:54:46] s2/fpga_xrt/B3_1pct_ft_M120/rep3 (147 left)
+[2026-12-06 19:55:13]   s2/fpga_xrt/B3_1pct_ft_M120/rep3: 13 runs, 802.576 ms/run, card 35.3 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 19:55:13] s2/native/B3_1pct_ft_M120/rep3 (146 left)
+[2026-12-06 19:55:34]   s2/native/B3_1pct_ft_M120/rep3: 28 runs, 360.944 ms/run, card 21.5 W, socket 180 W, server 229 W, ok 1
+[2026-12-06 19:55:34] s2/fpga_xrt/B3_1pct_qe_M10/rep3 (145 left)
+[2026-12-06 19:56:02]   s2/fpga_xrt/B3_1pct_qe_M10/rep3: 6 runs, 1786.699 ms/run, card 40.2 W, socket 58 W, server 108 W, ok 1
+[2026-12-06 19:56:02] s2/native/B3_1pct_qe_M10/rep3 (144 left)
+[2026-12-06 19:56:23]   s2/native/B3_1pct_qe_M10/rep3: 7 runs, 1515.887 ms/run, card 21.8 W, socket 177 W, server 245 W, ok 1
+[2026-12-06 19:56:23] s2/fpga_xrt/A1_0.5pct_ft_M8/rep3 (143 left)
+[2026-12-06 19:56:50]   s2/fpga_xrt/A1_0.5pct_ft_M8/rep3: 11 runs, 913.375 ms/run, card 34.0 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:56:50] s2/native/A1_0.5pct_ft_M8/rep3 (142 left)
+[2026-12-06 19:57:11]   s2/native/A1_0.5pct_ft_M8/rep3: 21 runs, 491.761 ms/run, card 21.5 W, socket 180 W, server 233 W, ok 1
+[2026-12-06 19:57:11] s2/fpga_xrt/A1_0.5pct_qe_M3/rep3 (141 left)
+[2026-12-06 19:57:41]   s2/fpga_xrt/A1_0.5pct_qe_M3/rep3: 5 runs, 2249.894 ms/run, card 38.0 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:57:41] s2/native/A1_0.5pct_qe_M3/rep3 (140 left)
+[2026-12-06 19:58:03]   s2/native/A1_0.5pct_qe_M3/rep3: 8 runs, 1409.969 ms/run, card 21.8 W, socket 180 W, server 246 W, ok 1
+[2026-12-06 19:58:03] s2/fpga_xrt/A4_0.5pct_ft_M8/rep3 (139 left)
+[2026-12-06 19:58:31]   s2/fpga_xrt/A4_0.5pct_ft_M8/rep3: 11 runs, 913.352 ms/run, card 34.3 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:58:31] s2/native/A4_0.5pct_ft_M8/rep3 (138 left)
+[2026-12-06 19:58:52]   s2/native/A4_0.5pct_ft_M8/rep3: 21 runs, 488.826 ms/run, card 21.4 W, socket 180 W, server 231 W, ok 1
+[2026-12-06 19:58:52] s2/fpga_xrt/A4_0.5pct_qe_M4/rep3 (137 left)
+[2026-12-06 19:59:19]   s2/fpga_xrt/A4_0.5pct_qe_M4/rep3: 5 runs, 2084.373 ms/run, card 40.0 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 19:59:19] s2/native/A4_0.5pct_qe_M4/rep3 (136 left)
+[2026-12-06 19:59:41]   s2/native/A4_0.5pct_qe_M4/rep3: 8 runs, 1284.720 ms/run, card 21.8 W, socket 180 W, server 248 W, ok 1
+[2026-12-06 19:59:41] s2/fpga_xrt/E2_0.4pct_ft_M12/rep3 (135 left)
+[2026-12-06 20:00:08]   s2/fpga_xrt/E2_0.4pct_ft_M12/rep3: 12 runs, 873.811 ms/run, card 34.5 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:00:08] s2/native/E2_0.4pct_ft_M12/rep3 (134 left)
+[2026-12-06 20:00:29]   s2/native/E2_0.4pct_ft_M12/rep3: 23 runs, 442.782 ms/run, card 21.5 W, socket 180 W, server 231 W, ok 1
+[2026-12-06 20:00:29] s2/fpga_xrt/E2_0.4pct_qe_M12/rep3 (133 left)
+[2026-12-06 20:00:56]   s2/fpga_xrt/E2_0.4pct_qe_M12/rep3: 6 runs, 1753.772 ms/run, card 45.2 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:00:56] s2/native/E2_0.4pct_qe_M12/rep3 (132 left)
+[2026-12-06 20:01:17]   s2/native/E2_0.4pct_qe_M12/rep3: 9 runs, 1123.804 ms/run, card 21.9 W, socket 179 W, server 246 W, ok 1
+[2026-12-06 20:01:17] s2/fpga_xrt/E6_0.4pct_ft_M9/rep3 (131 left)
+[2026-12-06 20:01:45]   s2/fpga_xrt/E6_0.4pct_ft_M9/rep3: 12 runs, 900.123 ms/run, card 34.4 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:01:45] s2/native/E6_0.4pct_ft_M9/rep3 (130 left)
+[2026-12-06 20:02:06]   s2/native/E6_0.4pct_ft_M9/rep3: 22 runs, 475.413 ms/run, card 21.5 W, socket 180 W, server 231 W, ok 1
+[2026-12-06 20:02:06] s2/fpga_xrt/E6_0.4pct_qe_M9/rep3 (129 left)
+[2026-12-06 20:02:34]   s2/fpga_xrt/E6_0.4pct_qe_M9/rep3: 6 runs, 1808.851 ms/run, card 44.2 W, socket 53 W, server 100 W, ok 1
+[2026-12-06 20:02:34] s2/native/E6_0.4pct_qe_M9/rep3 (128 left)
+[2026-12-06 20:02:56]   s2/native/E6_0.4pct_qe_M9/rep3: 9 runs, 1161.403 ms/run, card 21.9 W, socket 180 W, server 247 W, ok 1
+[2026-12-06 20:02:56] s2/fpga_xrt/D5_1pct_ft_M192/rep4 (127 left)
+[2026-12-06 20:03:23]   s2/fpga_xrt/D5_1pct_ft_M192/rep4: 13 runs, 799.611 ms/run, card 35.3 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 20:03:23] s2/native/D5_1pct_ft_M192/rep4 (126 left)
+[2026-12-06 20:03:44]   s2/native/D5_1pct_ft_M192/rep4: 29 runs, 356.684 ms/run, card 21.5 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 20:03:44] s2/fpga_xrt/D5_1pct_qe_M6/rep4 (125 left)
+[2026-12-06 20:04:13]   s2/fpga_xrt/D5_1pct_qe_M6/rep4: 6 runs, 1919.103 ms/run, card 36.4 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 20:04:13] s2/native/D5_1pct_qe_M6/rep4 (124 left)
+[2026-12-06 20:04:34]   s2/native/D5_1pct_qe_M6/rep4: 7 runs, 1504.137 ms/run, card 21.8 W, socket 179 W, server 247 W, ok 1
+[2026-12-06 20:04:34] s2/fpga_xrt/D4_0.3pct_ft_M384/rep4 (123 left)
+[2026-12-06 20:05:01]   s2/fpga_xrt/D4_0.3pct_ft_M384/rep4: 13 runs, 797.386 ms/run, card 35.6 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 20:05:01] s2/native/D4_0.3pct_ft_M384/rep4 (122 left)
+[2026-12-06 20:05:21]   s2/native/D4_0.3pct_ft_M384/rep4: 29 runs, 352.619 ms/run, card 21.5 W, socket 180 W, server 227 W, ok 1
+[2026-12-06 20:05:21] s2/fpga_xrt/D4_0.3pct_qe_M16/rep4 (121 left)
+[2026-12-06 20:05:48]   s2/fpga_xrt/D4_0.3pct_qe_M16/rep4: 6 runs, 1712.431 ms/run, card 43.9 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 20:05:48] s2/native/D4_0.3pct_qe_M16/rep4 (120 left)
+[2026-12-06 20:06:10]   s2/native/D4_0.3pct_qe_M16/rep4: 7 runs, 1527.044 ms/run, card 21.9 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 20:06:10] s2/fpga_xrt/D7_0.4pct_ft_M288/rep4 (119 left)
+[2026-12-06 20:06:37]   s2/fpga_xrt/D7_0.4pct_ft_M288/rep4: 13 runs, 798.148 ms/run, card 35.7 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 20:06:37] s2/native/D7_0.4pct_ft_M288/rep4 (118 left)
+[2026-12-06 20:06:57]   s2/native/D7_0.4pct_ft_M288/rep4: 29 runs, 353.783 ms/run, card 21.5 W, socket 180 W, server 225 W, ok 1
+[2026-12-06 20:06:57] s2/fpga_xrt/D7_0.4pct_qe_M12/rep4 (117 left)
+[2026-12-06 20:07:25]   s2/fpga_xrt/D7_0.4pct_qe_M12/rep4: 6 runs, 1753.864 ms/run, card 43.5 W, socket 51 W, server 96 W, ok 1
+[2026-12-06 20:07:25] s2/native/D7_0.4pct_qe_M12/rep4 (116 left)
+[2026-12-06 20:07:46]   s2/native/D7_0.4pct_qe_M12/rep4: 7 runs, 1537.219 ms/run, card 21.9 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 20:07:46] s2/fpga_xrt/D6_0.4pct_ft_M480/rep4 (115 left)
+[2026-12-06 20:08:14]   s2/fpga_xrt/D6_0.4pct_ft_M480/rep4: 13 runs, 796.839 ms/run, card 35.7 W, socket 52 W, server 100 W, ok 1
+[2026-12-06 20:08:14] s2/native/D6_0.4pct_ft_M480/rep4 (114 left)
+[2026-12-06 20:08:34]   s2/native/D6_0.4pct_ft_M480/rep4: 29 runs, 352.956 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 20:08:34] s2/fpga_xrt/D6_0.4pct_qe_M20/rep4 (113 left)
+[2026-12-06 20:09:00]   s2/fpga_xrt/D6_0.4pct_qe_M20/rep4: 6 runs, 1687.742 ms/run, card 41.8 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:09:00] s2/native/D6_0.4pct_qe_M20/rep4 (112 left)
+[2026-12-06 20:09:22]   s2/native/D6_0.4pct_qe_M20/rep4: 7 runs, 1508.884 ms/run, card 21.9 W, socket 176 W, server 243 W, ok 1
+[2026-12-06 20:09:22] s2/fpga_xrt/B4_0.3pct_ft_M192/rep4 (111 left)
+[2026-12-06 20:09:48]   s2/fpga_xrt/B4_0.3pct_ft_M192/rep4: 13 runs, 799.765 ms/run, card 35.4 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:09:48] s2/native/B4_0.3pct_ft_M192/rep4 (110 left)
+[2026-12-06 20:10:09]   s2/native/B4_0.3pct_ft_M192/rep4: 29 runs, 356.501 ms/run, card 21.5 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 20:10:09] s2/fpga_xrt/B4_0.3pct_qe_M9/rep4 (109 left)
+[2026-12-06 20:10:36]   s2/fpga_xrt/B4_0.3pct_qe_M9/rep4: 6 runs, 1808.910 ms/run, card 43.1 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:10:36] s2/native/B4_0.3pct_qe_M9/rep4 (108 left)
+[2026-12-06 20:10:58]   s2/native/B4_0.3pct_qe_M9/rep4: 7 runs, 1568.258 ms/run, card 21.9 W, socket 177 W, server 244 W, ok 1
+[2026-12-06 20:10:58] s2/fpga_xrt/D1_0.7pct_ft_M192/rep4 (107 left)
+[2026-12-06 20:11:24]   s2/fpga_xrt/D1_0.7pct_ft_M192/rep4: 13 runs, 799.767 ms/run, card 35.6 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:11:24] s2/native/D1_0.7pct_ft_M192/rep4 (106 left)
+[2026-12-06 20:11:45]   s2/native/D1_0.7pct_ft_M192/rep4: 29 runs, 356.628 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 20:11:45] s2/fpga_xrt/D1_0.7pct_qe_M8/rep4 (105 left)
+[2026-12-06 20:12:12]   s2/fpga_xrt/D1_0.7pct_qe_M8/rep4: 6 runs, 1836.295 ms/run, card 39.8 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:12:12] s2/native/D1_0.7pct_qe_M8/rep4 (104 left)
+[2026-12-06 20:12:34]   s2/native/D1_0.7pct_qe_M8/rep4: 7 runs, 1530.286 ms/run, card 21.9 W, socket 178 W, server 245 W, ok 1
+[2026-12-06 20:12:34] s2/fpga_xrt/D8_1pct_ft_M192/rep4 (103 left)
+[2026-12-06 20:13:00]   s2/fpga_xrt/D8_1pct_ft_M192/rep4: 13 runs, 799.723 ms/run, card 35.5 W, socket 50 W, server 96 W, ok 1
+[2026-12-06 20:13:00] s2/native/D8_1pct_ft_M192/rep4 (102 left)
+[2026-12-06 20:13:20]   s2/native/D8_1pct_ft_M192/rep4: 29 runs, 355.543 ms/run, card 21.5 W, socket 180 W, server 225 W, ok 1
+[2026-12-06 20:13:20] s2/fpga_xrt/D8_1pct_qe_M8/rep4 (101 left)
+[2026-12-06 20:13:49]   s2/fpga_xrt/D8_1pct_qe_M8/rep4: 6 runs, 1836.350 ms/run, card 38.6 W, socket 60 W, server 117 W, ok 1
+[2026-12-06 20:13:49] s2/native/D8_1pct_qe_M8/rep4 (100 left)
+[2026-12-06 20:14:10]   s2/native/D8_1pct_qe_M8/rep4: 7 runs, 1517.690 ms/run, card 21.9 W, socket 178 W, server 246 W, ok 1
+[2026-12-06 20:14:10] s2/fpga_xrt/C3_0.5pct_ft_M4608/rep4 (99 left)
+[2026-12-06 20:14:37]   s2/fpga_xrt/C3_0.5pct_ft_M4608/rep4: 13 runs, 795.695 ms/run, card 33.9 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 20:14:37] s2/native/C3_0.5pct_ft_M4608/rep4 (98 left)
+[2026-12-06 20:14:57]   s2/native/C3_0.5pct_ft_M4608/rep4: 29 runs, 350.668 ms/run, card 21.5 W, socket 180 W, server 225 W, ok 1
+[2026-12-06 20:14:57] s2/fpga_xrt/C3_0.5pct_qe_M48/rep4 (97 left)
+[2026-12-06 20:15:26]   s2/fpga_xrt/C3_0.5pct_qe_M48/rep4: 7 runs, 1629.789 ms/run, card 35.7 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 20:15:26] s2/native/C3_0.5pct_qe_M48/rep4 (96 left)
+[2026-12-06 20:15:46]   s2/native/C3_0.5pct_qe_M48/rep4: 7 runs, 1452.475 ms/run, card 21.8 W, socket 175 W, server 243 W, ok 1
+[2026-12-06 20:15:46] s2/fpga_xrt/C1_0.5pct_ft_M2560/rep4 (95 left)
+[2026-12-06 20:16:14]   s2/fpga_xrt/C1_0.5pct_ft_M2560/rep4: 13 runs, 795.217 ms/run, card 33.4 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:16:14] s2/native/C1_0.5pct_ft_M2560/rep4 (94 left)
+[2026-12-06 20:16:34]   s2/native/C1_0.5pct_ft_M2560/rep4: 29 runs, 351.360 ms/run, card 21.5 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 20:16:34] s2/fpga_xrt/C1_0.5pct_qe_M30/rep4 (93 left)
+[2026-12-06 20:17:02]   s2/fpga_xrt/C1_0.5pct_qe_M30/rep4: 7 runs, 1654.449 ms/run, card 34.5 W, socket 55 W, server 104 W, ok 1
+[2026-12-06 20:17:02] s2/native/C1_0.5pct_qe_M30/rep4 (92 left)
+[2026-12-06 20:17:24]   s2/native/C1_0.5pct_qe_M30/rep4: 8 runs, 1419.754 ms/run, card 21.8 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 20:17:24] s2/fpga_xrt/B5_0.5pct_ft_M48/rep4 (91 left)
+[2026-12-06 20:17:51]   s2/fpga_xrt/B5_0.5pct_ft_M48/rep4: 13 runs, 814.547 ms/run, card 35.1 W, socket 53 W, server 100 W, ok 1
+[2026-12-06 20:17:51] s2/native/B5_0.5pct_ft_M48/rep4 (90 left)
+[2026-12-06 20:18:12]   s2/native/B5_0.5pct_ft_M48/rep4: 27 runs, 374.232 ms/run, card 21.4 W, socket 180 W, server 227 W, ok 1
+[2026-12-06 20:18:12] s2/fpga_xrt/B5_0.5pct_qe_M6/rep4 (89 left)
+[2026-12-06 20:18:40]   s2/fpga_xrt/B5_0.5pct_qe_M6/rep4: 6 runs, 1919.115 ms/run, card 43.3 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 20:18:40] s2/native/B5_0.5pct_qe_M6/rep4 (88 left)
+[2026-12-06 20:19:02]   s2/native/B5_0.5pct_qe_M6/rep4: 7 runs, 1573.841 ms/run, card 21.9 W, socket 178 W, server 245 W, ok 1
+[2026-12-06 20:19:02] s2/fpga_xrt/B7_1pct_ft_M160/rep4 (87 left)
+[2026-12-06 20:19:29]   s2/fpga_xrt/B7_1pct_ft_M160/rep4: 13 runs, 800.808 ms/run, card 35.1 W, socket 51 W, server 96 W, ok 1
+[2026-12-06 20:19:29] s2/native/B7_1pct_ft_M160/rep4 (86 left)
+[2026-12-06 20:19:50]   s2/native/B7_1pct_ft_M160/rep4: 29 runs, 356.885 ms/run, card 21.5 W, socket 180 W, server 227 W, ok 1
+[2026-12-06 20:19:50] s2/fpga_xrt/B7_1pct_qe_M15/rep4 (85 left)
+[2026-12-06 20:20:17]   s2/fpga_xrt/B7_1pct_qe_M15/rep4: 6 runs, 1720.645 ms/run, card 41.0 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 20:20:17] s2/native/B7_1pct_qe_M15/rep4 (84 left)
+[2026-12-06 20:20:38]   s2/native/B7_1pct_qe_M15/rep4: 7 runs, 1510.771 ms/run, card 21.8 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 20:20:38] s2/fpga_xrt/B3_1pct_ft_M120/rep4 (83 left)
+[2026-12-06 20:21:05]   s2/fpga_xrt/B3_1pct_ft_M120/rep4: 13 runs, 802.667 ms/run, card 35.4 W, socket 50 W, server 96 W, ok 1
+[2026-12-06 20:21:05] s2/native/B3_1pct_ft_M120/rep4 (82 left)
+[2026-12-06 20:21:26]   s2/native/B3_1pct_ft_M120/rep4: 28 runs, 359.142 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 20:21:26] s2/fpga_xrt/B3_1pct_qe_M10/rep4 (81 left)
+[2026-12-06 20:21:54]   s2/fpga_xrt/B3_1pct_qe_M10/rep4: 6 runs, 1786.858 ms/run, card 40.2 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:21:54] s2/native/B3_1pct_qe_M10/rep4 (80 left)
+[2026-12-06 20:22:15]   s2/native/B3_1pct_qe_M10/rep4: 7 runs, 1516.124 ms/run, card 21.8 W, socket 177 W, server 245 W, ok 1
+[2026-12-06 20:22:15] s2/fpga_xrt/A1_0.5pct_ft_M8/rep4 (79 left)
+[2026-12-06 20:22:42]   s2/fpga_xrt/A1_0.5pct_ft_M8/rep4: 11 runs, 913.244 ms/run, card 34.1 W, socket 70 W, server 140 W, ok 1
+[2026-12-06 20:22:42] s2/native/A1_0.5pct_ft_M8/rep4 (78 left)
+[2026-12-06 20:23:03]   s2/native/A1_0.5pct_ft_M8/rep4: 21 runs, 498.789 ms/run, card 21.5 W, socket 180 W, server 236 W, ok 1
+[2026-12-06 20:23:03] s2/fpga_xrt/A1_0.5pct_qe_M3/rep4 (77 left)
+[2026-12-06 20:23:33]   s2/fpga_xrt/A1_0.5pct_qe_M3/rep4: 5 runs, 2249.843 ms/run, card 38.0 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 20:23:33] s2/native/A1_0.5pct_qe_M3/rep4 (76 left)
+[2026-12-06 20:23:54]   s2/native/A1_0.5pct_qe_M3/rep4: 8 runs, 1407.207 ms/run, card 21.8 W, socket 180 W, server 246 W, ok 1
+[2026-12-06 20:23:54] s2/fpga_xrt/A4_0.5pct_ft_M8/rep4 (75 left)
+[2026-12-06 20:24:22]   s2/fpga_xrt/A4_0.5pct_ft_M8/rep4: 11 runs, 913.218 ms/run, card 34.3 W, socket 54 W, server 100 W, ok 1
+[2026-12-06 20:24:22] s2/native/A4_0.5pct_ft_M8/rep4 (74 left)
+[2026-12-06 20:24:43]   s2/native/A4_0.5pct_ft_M8/rep4: 21 runs, 491.153 ms/run, card 21.5 W, socket 180 W, server 232 W, ok 1
+[2026-12-06 20:24:43] s2/fpga_xrt/A4_0.5pct_qe_M4/rep4 (73 left)
+[2026-12-06 20:25:11]   s2/fpga_xrt/A4_0.5pct_qe_M4/rep4: 5 runs, 2084.532 ms/run, card 40.1 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:25:11] s2/native/A4_0.5pct_qe_M4/rep4 (72 left)
+[2026-12-06 20:25:33]   s2/native/A4_0.5pct_qe_M4/rep4: 8 runs, 1286.741 ms/run, card 21.8 W, socket 180 W, server 247 W, ok 1
+[2026-12-06 20:25:33] s2/fpga_xrt/E2_0.4pct_ft_M12/rep4 (71 left)
+[2026-12-06 20:25:59]   s2/fpga_xrt/E2_0.4pct_ft_M12/rep4: 12 runs, 873.664 ms/run, card 34.6 W, socket 51 W, server 97 W, ok 1
+[2026-12-06 20:25:59] s2/native/E2_0.4pct_ft_M12/rep4 (70 left)
+[2026-12-06 20:26:20]   s2/native/E2_0.4pct_ft_M12/rep4: 23 runs, 448.505 ms/run, card 21.5 W, socket 180 W, server 233 W, ok 1
+[2026-12-06 20:26:20] s2/fpga_xrt/E2_0.4pct_qe_M12/rep4 (69 left)
+[2026-12-06 20:26:47]   s2/fpga_xrt/E2_0.4pct_qe_M12/rep4: 6 runs, 1753.793 ms/run, card 45.3 W, socket 51 W, server 96 W, ok 1
+[2026-12-06 20:26:47] s2/native/E2_0.4pct_qe_M12/rep4 (68 left)
+[2026-12-06 20:27:08]   s2/native/E2_0.4pct_qe_M12/rep4: 9 runs, 1122.425 ms/run, card 21.9 W, socket 179 W, server 247 W, ok 1
+[2026-12-06 20:27:08] s2/fpga_xrt/E6_0.4pct_ft_M9/rep4 (67 left)
+[2026-12-06 20:27:35]   s2/fpga_xrt/E6_0.4pct_ft_M9/rep4: 12 runs, 900.090 ms/run, card 34.5 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:27:35] s2/native/E6_0.4pct_ft_M9/rep4 (66 left)
+[2026-12-06 20:27:56]   s2/native/E6_0.4pct_ft_M9/rep4: 21 runs, 476.968 ms/run, card 21.6 W, socket 180 W, server 233 W, ok 1
+[2026-12-06 20:27:56] s2/fpga_xrt/E6_0.4pct_qe_M9/rep4 (65 left)
+[2026-12-06 20:28:23]   s2/fpga_xrt/E6_0.4pct_qe_M9/rep4: 6 runs, 1808.819 ms/run, card 44.3 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:28:23] s2/native/E6_0.4pct_qe_M9/rep4 (64 left)
+[2026-12-06 20:28:45]   s2/native/E6_0.4pct_qe_M9/rep4: 9 runs, 1163.768 ms/run, card 21.9 W, socket 180 W, server 247 W, ok 1
+[2026-12-06 20:28:45] s2/fpga_xrt/D5_1pct_ft_M192/rep5 (63 left)
+[2026-12-06 20:29:11]   s2/fpga_xrt/D5_1pct_ft_M192/rep5: 13 runs, 799.767 ms/run, card 35.3 W, socket 52 W, server 98 W, ok 1
+[2026-12-06 20:29:11] s2/native/D5_1pct_ft_M192/rep5 (62 left)
+[2026-12-06 20:29:32]   s2/native/D5_1pct_ft_M192/rep5: 28 runs, 357.844 ms/run, card 21.6 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 20:29:32] s2/fpga_xrt/D5_1pct_qe_M6/rep5 (61 left)
+[2026-12-06 20:30:01]   s2/fpga_xrt/D5_1pct_qe_M6/rep5: 6 runs, 1919.100 ms/run, card 36.4 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:30:01] s2/native/D5_1pct_qe_M6/rep5 (60 left)
+[2026-12-06 20:30:22]   s2/native/D5_1pct_qe_M6/rep5: 7 runs, 1503.264 ms/run, card 21.9 W, socket 179 W, server 247 W, ok 1
+[2026-12-06 20:30:22] s2/fpga_xrt/D4_0.3pct_ft_M384/rep5 (59 left)
+[2026-12-06 20:30:49]   s2/fpga_xrt/D4_0.3pct_ft_M384/rep5: 13 runs, 797.317 ms/run, card 35.7 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 20:30:49] s2/native/D4_0.3pct_ft_M384/rep5 (58 left)
+[2026-12-06 20:31:09]   s2/native/D4_0.3pct_ft_M384/rep5: 29 runs, 352.555 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 20:31:09] s2/fpga_xrt/D4_0.3pct_qe_M16/rep5 (57 left)
+[2026-12-06 20:31:36]   s2/fpga_xrt/D4_0.3pct_qe_M16/rep5: 6 runs, 1712.478 ms/run, card 43.9 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:31:36] s2/native/D4_0.3pct_qe_M16/rep5 (56 left)
+[2026-12-06 20:31:58]   s2/native/D4_0.3pct_qe_M16/rep5: 7 runs, 1526.525 ms/run, card 21.9 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 20:31:58] s2/fpga_xrt/D7_0.4pct_ft_M288/rep5 (55 left)
+[2026-12-06 20:32:25]   s2/fpga_xrt/D7_0.4pct_ft_M288/rep5: 13 runs, 798.144 ms/run, card 35.7 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 20:32:25] s2/native/D7_0.4pct_ft_M288/rep5 (54 left)
+[2026-12-06 20:32:46]   s2/native/D7_0.4pct_ft_M288/rep5: 29 runs, 353.428 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 20:32:46] s2/fpga_xrt/D7_0.4pct_qe_M12/rep5 (53 left)
+[2026-12-06 20:33:13]   s2/fpga_xrt/D7_0.4pct_qe_M12/rep5: 6 runs, 1753.756 ms/run, card 43.5 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 20:33:13] s2/native/D7_0.4pct_qe_M12/rep5 (52 left)
+[2026-12-06 20:33:35]   s2/native/D7_0.4pct_qe_M12/rep5: 7 runs, 1537.501 ms/run, card 21.9 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 20:33:35] s2/fpga_xrt/D6_0.4pct_ft_M480/rep5 (51 left)
+[2026-12-06 20:34:02]   s2/fpga_xrt/D6_0.4pct_ft_M480/rep5: 13 runs, 796.842 ms/run, card 35.7 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 20:34:02] s2/native/D6_0.4pct_ft_M480/rep5 (50 left)
+[2026-12-06 20:34:22]   s2/native/D6_0.4pct_ft_M480/rep5: 29 runs, 351.927 ms/run, card 21.5 W, socket 180 W, server 227 W, ok 1
+[2026-12-06 20:34:22] s2/fpga_xrt/D6_0.4pct_qe_M20/rep5 (49 left)
+[2026-12-06 20:34:49]   s2/fpga_xrt/D6_0.4pct_qe_M20/rep5: 6 runs, 1687.564 ms/run, card 41.9 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 20:34:49] s2/native/D6_0.4pct_qe_M20/rep5 (48 left)
+[2026-12-06 20:35:11]   s2/native/D6_0.4pct_qe_M20/rep5: 7 runs, 1507.770 ms/run, card 21.9 W, socket 176 W, server 243 W, ok 1
+[2026-12-06 20:35:11] s2/fpga_xrt/B4_0.3pct_ft_M192/rep5 (47 left)
+[2026-12-06 20:35:38]   s2/fpga_xrt/B4_0.3pct_ft_M192/rep5: 13 runs, 799.863 ms/run, card 35.4 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 20:35:38] s2/native/B4_0.3pct_ft_M192/rep5 (46 left)
+[2026-12-06 20:35:58]   s2/native/B4_0.3pct_ft_M192/rep5: 29 runs, 355.593 ms/run, card 21.5 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 20:35:58] s2/fpga_xrt/B4_0.3pct_qe_M9/rep5 (45 left)
+[2026-12-06 20:36:26]   s2/fpga_xrt/B4_0.3pct_qe_M9/rep5: 6 runs, 1808.842 ms/run, card 43.1 W, socket 53 W, server 99 W, ok 1
+[2026-12-06 20:36:26] s2/native/B4_0.3pct_qe_M9/rep5 (44 left)
+[2026-12-06 20:36:48]   s2/native/B4_0.3pct_qe_M9/rep5: 7 runs, 1568.106 ms/run, card 21.9 W, socket 177 W, server 245 W, ok 1
+[2026-12-06 20:36:48] s2/fpga_xrt/D1_0.7pct_ft_M192/rep5 (43 left)
+[2026-12-06 20:37:15]   s2/fpga_xrt/D1_0.7pct_ft_M192/rep5: 13 runs, 799.835 ms/run, card 35.6 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:37:15] s2/native/D1_0.7pct_ft_M192/rep5 (42 left)
+[2026-12-06 20:37:36]   s2/native/D1_0.7pct_ft_M192/rep5: 29 runs, 356.512 ms/run, card 21.6 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 20:37:36] s2/fpga_xrt/D1_0.7pct_qe_M8/rep5 (41 left)
+[2026-12-06 20:38:03]   s2/fpga_xrt/D1_0.7pct_qe_M8/rep5: 6 runs, 1836.470 ms/run, card 39.8 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:38:03] s2/native/D1_0.7pct_qe_M8/rep5 (40 left)
+[2026-12-06 20:38:24]   s2/native/D1_0.7pct_qe_M8/rep5: 7 runs, 1528.539 ms/run, card 21.9 W, socket 178 W, server 245 W, ok 1
+[2026-12-06 20:38:24] s2/fpga_xrt/D8_1pct_ft_M192/rep5 (39 left)
+[2026-12-06 20:38:51]   s2/fpga_xrt/D8_1pct_ft_M192/rep5: 13 runs, 799.756 ms/run, card 35.5 W, socket 51 W, server 96 W, ok 1
+[2026-12-06 20:38:51] s2/native/D8_1pct_ft_M192/rep5 (38 left)
+[2026-12-06 20:39:12]   s2/native/D8_1pct_ft_M192/rep5: 29 runs, 355.530 ms/run, card 21.5 W, socket 180 W, server 226 W, ok 1
+[2026-12-06 20:39:12] s2/fpga_xrt/D8_1pct_qe_M8/rep5 (37 left)
+[2026-12-06 20:39:40]   s2/fpga_xrt/D8_1pct_qe_M8/rep5: 6 runs, 1836.376 ms/run, card 38.6 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 20:39:40] s2/native/D8_1pct_qe_M8/rep5 (36 left)
+[2026-12-06 20:40:01]   s2/native/D8_1pct_qe_M8/rep5: 7 runs, 1517.723 ms/run, card 21.9 W, socket 178 W, server 246 W, ok 1
+[2026-12-06 20:40:01] s2/fpga_xrt/C3_0.5pct_ft_M4608/rep5 (35 left)
+[2026-12-06 20:40:28]   s2/fpga_xrt/C3_0.5pct_ft_M4608/rep5: 13 runs, 795.516 ms/run, card 33.9 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:40:28] s2/native/C3_0.5pct_ft_M4608/rep5 (34 left)
+[2026-12-06 20:40:49]   s2/native/C3_0.5pct_ft_M4608/rep5: 29 runs, 354.476 ms/run, card 21.5 W, socket 180 W, server 229 W, ok 1
+[2026-12-06 20:40:49] s2/fpga_xrt/C3_0.5pct_qe_M48/rep5 (33 left)
+[2026-12-06 20:41:17]   s2/fpga_xrt/C3_0.5pct_qe_M48/rep5: 7 runs, 1629.861 ms/run, card 35.7 W, socket 51 W, server 94 W, ok 1
+[2026-12-06 20:41:17] s2/native/C3_0.5pct_qe_M48/rep5 (32 left)
+[2026-12-06 20:41:38]   s2/native/C3_0.5pct_qe_M48/rep5: 7 runs, 1451.485 ms/run, card 21.8 W, socket 175 W, server 243 W, ok 1
+[2026-12-06 20:41:38] s2/fpga_xrt/C1_0.5pct_ft_M2560/rep5 (31 left)
+[2026-12-06 20:42:05]   s2/fpga_xrt/C1_0.5pct_ft_M2560/rep5: 13 runs, 795.154 ms/run, card 33.4 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:42:05] s2/native/C1_0.5pct_ft_M2560/rep5 (30 left)
+[2026-12-06 20:42:25]   s2/native/C1_0.5pct_ft_M2560/rep5: 29 runs, 351.827 ms/run, card 21.5 W, socket 180 W, server 229 W, ok 1
+[2026-12-06 20:42:25] s2/fpga_xrt/C1_0.5pct_qe_M30/rep5 (29 left)
+[2026-12-06 20:42:54]   s2/fpga_xrt/C1_0.5pct_qe_M30/rep5: 7 runs, 1654.629 ms/run, card 34.5 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:42:54] s2/native/C1_0.5pct_qe_M30/rep5 (28 left)
+[2026-12-06 20:43:16]   s2/native/C1_0.5pct_qe_M30/rep5: 8 runs, 1421.062 ms/run, card 21.8 W, socket 176 W, server 244 W, ok 1
+[2026-12-06 20:43:16] s2/fpga_xrt/B5_0.5pct_ft_M48/rep5 (27 left)
+[2026-12-06 20:43:43]   s2/fpga_xrt/B5_0.5pct_ft_M48/rep5: 13 runs, 814.588 ms/run, card 35.0 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 20:43:43] s2/native/B5_0.5pct_ft_M48/rep5 (26 left)
+[2026-12-06 20:44:04]   s2/native/B5_0.5pct_ft_M48/rep5: 27 runs, 374.205 ms/run, card 21.4 W, socket 180 W, server 228 W, ok 1
+[2026-12-06 20:44:04] s2/fpga_xrt/B5_0.5pct_qe_M6/rep5 (25 left)
+[2026-12-06 20:44:33]   s2/fpga_xrt/B5_0.5pct_qe_M6/rep5: 6 runs, 1919.161 ms/run, card 43.2 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:44:33] s2/native/B5_0.5pct_qe_M6/rep5 (24 left)
+[2026-12-06 20:44:55]   s2/native/B5_0.5pct_qe_M6/rep5: 7 runs, 1575.945 ms/run, card 21.8 W, socket 178 W, server 245 W, ok 1
+[2026-12-06 20:44:55] s2/fpga_xrt/B7_1pct_ft_M160/rep5 (23 left)
+[2026-12-06 20:45:23]   s2/fpga_xrt/B7_1pct_ft_M160/rep5: 13 runs, 800.706 ms/run, card 35.0 W, socket 51 W, server 96 W, ok 1
+[2026-12-06 20:45:23] s2/native/B7_1pct_ft_M160/rep5 (22 left)
+[2026-12-06 20:45:44]   s2/native/B7_1pct_ft_M160/rep5: 29 runs, 356.681 ms/run, card 21.5 W, socket 180 W, server 227 W, ok 1
+[2026-12-06 20:45:44] s2/fpga_xrt/B7_1pct_qe_M15/rep5 (21 left)
+[2026-12-06 20:46:11]   s2/fpga_xrt/B7_1pct_qe_M15/rep5: 6 runs, 1720.766 ms/run, card 40.9 W, socket 50 W, server 96 W, ok 1
+[2026-12-06 20:46:11] s2/native/B7_1pct_qe_M15/rep5 (20 left)
+[2026-12-06 20:46:32]   s2/native/B7_1pct_qe_M15/rep5: 7 runs, 1510.736 ms/run, card 21.8 W, socket 177 W, server 244 W, ok 1
+[2026-12-06 20:46:32] s2/fpga_xrt/B3_1pct_ft_M120/rep5 (19 left)
+[2026-12-06 20:46:59]   s2/fpga_xrt/B3_1pct_ft_M120/rep5: 13 runs, 802.635 ms/run, card 35.3 W, socket 50 W, server 96 W, ok 1
+[2026-12-06 20:46:59] s2/native/B3_1pct_ft_M120/rep5 (18 left)
+[2026-12-06 20:47:20]   s2/native/B3_1pct_ft_M120/rep5: 28 runs, 359.049 ms/run, card 21.5 W, socket 180 W, server 225 W, ok 1
+[2026-12-06 20:47:20] s2/fpga_xrt/B3_1pct_qe_M10/rep5 (17 left)
+[2026-12-06 20:47:47]   s2/fpga_xrt/B3_1pct_qe_M10/rep5: 6 runs, 1786.676 ms/run, card 40.3 W, socket 52 W, server 97 W, ok 1
+[2026-12-06 20:47:47] s2/native/B3_1pct_qe_M10/rep5 (16 left)
+[2026-12-06 20:48:08]   s2/native/B3_1pct_qe_M10/rep5: 7 runs, 1513.758 ms/run, card 21.8 W, socket 177 W, server 245 W, ok 1
+[2026-12-06 20:48:08] s2/fpga_xrt/A1_0.5pct_ft_M8/rep5 (15 left)
+[2026-12-06 20:48:34]   s2/fpga_xrt/A1_0.5pct_ft_M8/rep5: 11 runs, 913.187 ms/run, card 34.1 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:48:34] s2/native/A1_0.5pct_ft_M8/rep5 (14 left)
+[2026-12-06 20:48:55]   s2/native/A1_0.5pct_ft_M8/rep5: 21 runs, 488.737 ms/run, card 21.5 W, socket 180 W, server 231 W, ok 1
+[2026-12-06 20:48:55] s2/fpga_xrt/A1_0.5pct_qe_M3/rep5 (13 left)
+[2026-12-06 20:49:23]   s2/fpga_xrt/A1_0.5pct_qe_M3/rep5: 5 runs, 2249.815 ms/run, card 38.1 W, socket 50 W, server 94 W, ok 1
+[2026-12-06 20:49:23] s2/native/A1_0.5pct_qe_M3/rep5 (12 left)
+[2026-12-06 20:49:45]   s2/native/A1_0.5pct_qe_M3/rep5: 8 runs, 1407.582 ms/run, card 21.8 W, socket 180 W, server 246 W, ok 1
+[2026-12-06 20:49:45] s2/fpga_xrt/A4_0.5pct_ft_M8/rep5 (11 left)
+[2026-12-06 20:50:11]   s2/fpga_xrt/A4_0.5pct_ft_M8/rep5: 11 runs, 913.407 ms/run, card 34.3 W, socket 50 W, server 96 W, ok 1
+[2026-12-06 20:50:11] s2/native/A4_0.5pct_ft_M8/rep5 (10 left)
+[2026-12-06 20:50:32]   s2/native/A4_0.5pct_ft_M8/rep5: 21 runs, 494.101 ms/run, card 21.5 W, socket 180 W, server 234 W, ok 1
+[2026-12-06 20:50:32] s2/fpga_xrt/A4_0.5pct_qe_M4/rep5 (9 left)
+[2026-12-06 20:51:00]   s2/fpga_xrt/A4_0.5pct_qe_M4/rep5: 5 runs, 2084.488 ms/run, card 40.1 W, socket 49 W, server 94 W, ok 1
+[2026-12-06 20:51:00] s2/native/A4_0.5pct_qe_M4/rep5 (8 left)
+[2026-12-06 20:51:22]   s2/native/A4_0.5pct_qe_M4/rep5: 8 runs, 1284.051 ms/run, card 21.8 W, socket 180 W, server 247 W, ok 1
+[2026-12-06 20:51:22] s2/fpga_xrt/E2_0.4pct_ft_M12/rep5 (7 left)
+[2026-12-06 20:51:50]   s2/fpga_xrt/E2_0.4pct_ft_M12/rep5: 12 runs, 873.848 ms/run, card 34.6 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 20:51:50] s2/native/E2_0.4pct_ft_M12/rep5 (6 left)
+[2026-12-06 20:52:10]   s2/native/E2_0.4pct_ft_M12/rep5: 23 runs, 442.892 ms/run, card 21.5 W, socket 180 W, server 231 W, ok 1
+[2026-12-06 20:52:10] s2/fpga_xrt/E2_0.4pct_qe_M12/rep5 (5 left)
+[2026-12-06 20:52:38]   s2/fpga_xrt/E2_0.4pct_qe_M12/rep5: 6 runs, 1753.860 ms/run, card 45.2 W, socket 50 W, server 95 W, ok 1
+[2026-12-06 20:52:38] s2/native/E2_0.4pct_qe_M12/rep5 (4 left)
+[2026-12-06 20:52:59]   s2/native/E2_0.4pct_qe_M12/rep5: 9 runs, 1121.297 ms/run, card 21.9 W, socket 179 W, server 247 W, ok 1
+[2026-12-06 20:52:59] s2/fpga_xrt/E6_0.4pct_ft_M9/rep5 (3 left)
+[2026-12-06 20:53:27]   s2/fpga_xrt/E6_0.4pct_ft_M9/rep5: 12 runs, 900.116 ms/run, card 34.5 W, socket 49 W, server 93 W, ok 1
+[2026-12-06 20:53:27] s2/native/E6_0.4pct_ft_M9/rep5 (2 left)
+[2026-12-06 20:53:48]   s2/native/E6_0.4pct_ft_M9/rep5: 22 runs, 475.052 ms/run, card 21.5 W, socket 180 W, server 232 W, ok 1
+[2026-12-06 20:53:48] s2/fpga_xrt/E6_0.4pct_qe_M9/rep5 (1 left)
+[2026-12-06 20:54:16]   s2/fpga_xrt/E6_0.4pct_qe_M9/rep5: 6 runs, 1808.915 ms/run, card 44.2 W, socket 50 W, server 96 W, ok 1
+[2026-12-06 20:54:16] s2/native/E6_0.4pct_qe_M9/rep5 (0 left)
+[2026-12-06 20:54:38]   s2/native/E6_0.4pct_qe_M9/rep5: 9 runs, 1161.423 ms/run, card 21.9 W, socket 180 W, server 247 W, ok 1

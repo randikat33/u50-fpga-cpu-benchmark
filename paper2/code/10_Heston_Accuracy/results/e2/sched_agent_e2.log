@@ -1,0 +1,303 @@
+nohup: ignoring input
+2026-12-07 13:21:01 agent (main: gpu) listening on port 50555, pinned to CPUs 11,12,13,14,15,16,17,18,19
+2026-12-07 13:21:01 agent (cpu: cpu) listening on port 50556, pinned to CPUs 31,32,33,34,35,36,37,38,39
+2026-12-07 13:22:02 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:22:02 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:23:02 coordinator disconnected from port 50555
+2026-12-07 13:23:02 coordinator disconnected from port 50556
+2026-12-07 13:23:42 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:23:42 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:24:48 coordinator disconnected from port 50555
+2026-12-07 13:24:48 coordinator disconnected from port 50556
+2026-12-07 13:25:31 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:25:31 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:26:31 coordinator disconnected from port 50555
+2026-12-07 13:26:31 coordinator disconnected from port 50556
+2026-12-07 13:27:13 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:27:13 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:28:19 coordinator disconnected from port 50555
+2026-12-07 13:28:19 coordinator disconnected from port 50556
+2026-12-07 13:29:01 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:29:01 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:30:01 coordinator disconnected from port 50555
+2026-12-07 13:30:01 coordinator disconnected from port 50556
+2026-12-07 13:30:41 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:30:41 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:31:48 coordinator disconnected from port 50555
+2026-12-07 13:31:48 coordinator disconnected from port 50556
+2026-12-07 13:32:31 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:32:31 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:33:37 coordinator disconnected from port 50555
+2026-12-07 13:33:37 coordinator disconnected from port 50556
+2026-12-07 13:34:19 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:34:19 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:35:26 coordinator disconnected from port 50555
+2026-12-07 13:35:26 coordinator disconnected from port 50556
+2026-12-07 13:36:08 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:36:08 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:37:15 coordinator disconnected from port 50555
+2026-12-07 13:37:15 coordinator disconnected from port 50556
+2026-12-07 13:37:56 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:37:56 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:38:57 coordinator disconnected from port 50555
+2026-12-07 13:38:57 coordinator disconnected from port 50556
+2026-12-07 13:39:36 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:39:36 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:40:37 coordinator disconnected from port 50555
+2026-12-07 13:40:37 coordinator disconnected from port 50556
+2026-12-07 13:41:19 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:41:19 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:42:19 coordinator disconnected from port 50555
+2026-12-07 13:42:19 coordinator disconnected from port 50556
+2026-12-07 13:42:59 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:42:59 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:44:06 coordinator disconnected from port 50555
+2026-12-07 13:44:06 coordinator disconnected from port 50556
+2026-12-07 13:44:48 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:44:48 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:45:49 coordinator disconnected from port 50555
+2026-12-07 13:45:49 coordinator disconnected from port 50556
+2026-12-07 13:46:29 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:46:29 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:47:30 coordinator disconnected from port 50555
+2026-12-07 13:47:30 coordinator disconnected from port 50556
+2026-12-07 13:48:13 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:48:13 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:49:19 coordinator disconnected from port 50555
+2026-12-07 13:49:19 coordinator disconnected from port 50556
+2026-12-07 13:50:01 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:50:01 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:51:08 coordinator disconnected from port 50555
+2026-12-07 13:51:08 coordinator disconnected from port 50556
+2026-12-07 13:51:51 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:51:51 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:52:57 coordinator disconnected from port 50555
+2026-12-07 13:52:57 coordinator disconnected from port 50556
+2026-12-07 13:53:39 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:53:39 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:54:40 coordinator disconnected from port 50555
+2026-12-07 13:54:40 coordinator disconnected from port 50556
+2026-12-07 13:55:19 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:55:19 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:56:20 coordinator disconnected from port 50555
+2026-12-07 13:56:20 coordinator disconnected from port 50556
+2026-12-07 13:56:59 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:56:59 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:58:06 coordinator disconnected from port 50555
+2026-12-07 13:58:06 coordinator disconnected from port 50556
+2026-12-07 13:58:48 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 13:58:48 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 13:59:48 coordinator disconnected from port 50555
+2026-12-07 13:59:48 coordinator disconnected from port 50556
+2026-12-07 14:00:29 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:00:29 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:01:36 coordinator disconnected from port 50555
+2026-12-07 14:01:36 coordinator disconnected from port 50556
+2026-12-07 14:02:18 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:02:18 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:03:18 coordinator disconnected from port 50555
+2026-12-07 14:03:18 coordinator disconnected from port 50556
+2026-12-07 14:03:58 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:03:58 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:05:04 coordinator disconnected from port 50555
+2026-12-07 14:05:04 coordinator disconnected from port 50556
+2026-12-07 14:05:46 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:05:46 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:06:53 coordinator disconnected from port 50555
+2026-12-07 14:06:53 coordinator disconnected from port 50556
+2026-12-07 14:07:35 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:07:35 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:08:41 coordinator disconnected from port 50555
+2026-12-07 14:08:41 coordinator disconnected from port 50556
+2026-12-07 14:09:24 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:09:24 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:10:31 coordinator disconnected from port 50555
+2026-12-07 14:10:31 coordinator disconnected from port 50556
+2026-12-07 14:11:12 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:11:12 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:12:13 coordinator disconnected from port 50555
+2026-12-07 14:12:13 coordinator disconnected from port 50556
+2026-12-07 14:12:53 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:12:53 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:13:54 coordinator disconnected from port 50555
+2026-12-07 14:13:54 coordinator disconnected from port 50556
+2026-12-07 14:14:36 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:14:36 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:15:36 coordinator disconnected from port 50555
+2026-12-07 14:15:36 coordinator disconnected from port 50556
+2026-12-07 14:16:16 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:16:16 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:17:24 coordinator disconnected from port 50555
+2026-12-07 14:17:24 coordinator disconnected from port 50556
+2026-12-07 14:18:05 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:18:05 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:19:06 coordinator disconnected from port 50555
+2026-12-07 14:19:06 coordinator disconnected from port 50556
+2026-12-07 14:19:45 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:19:45 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:20:46 coordinator disconnected from port 50555
+2026-12-07 14:20:46 coordinator disconnected from port 50556
+2026-12-07 14:21:28 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:21:28 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:22:35 coordinator disconnected from port 50555
+2026-12-07 14:22:35 coordinator disconnected from port 50556
+2026-12-07 14:23:17 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:23:17 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:24:24 coordinator disconnected from port 50555
+2026-12-07 14:24:24 coordinator disconnected from port 50556
+2026-12-07 14:25:06 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:25:07 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:26:13 coordinator disconnected from port 50555
+2026-12-07 14:26:13 coordinator disconnected from port 50556
+2026-12-07 14:26:55 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:26:55 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:27:56 coordinator disconnected from port 50555
+2026-12-07 14:27:56 coordinator disconnected from port 50556
+2026-12-07 14:28:36 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:28:36 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:29:36 coordinator disconnected from port 50555
+2026-12-07 14:29:36 coordinator disconnected from port 50556
+2026-12-07 14:30:12 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:30:12 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:31:13 coordinator disconnected from port 50555
+2026-12-07 14:31:13 coordinator disconnected from port 50556
+2026-12-07 14:31:49 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:31:49 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:32:50 coordinator disconnected from port 50555
+2026-12-07 14:32:50 coordinator disconnected from port 50556
+2026-12-07 14:33:27 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:33:27 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:34:27 coordinator disconnected from port 50555
+2026-12-07 14:34:27 coordinator disconnected from port 50556
+2026-12-07 14:35:05 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:35:05 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:36:06 coordinator disconnected from port 50555
+2026-12-07 14:36:06 coordinator disconnected from port 50556
+2026-12-07 14:36:42 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:36:42 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:37:42 coordinator disconnected from port 50555
+2026-12-07 14:37:42 coordinator disconnected from port 50556
+2026-12-07 14:38:18 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:38:18 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:39:19 coordinator disconnected from port 50555
+2026-12-07 14:39:19 coordinator disconnected from port 50556
+2026-12-07 14:39:56 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:39:56 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:40:57 coordinator disconnected from port 50555
+2026-12-07 14:40:57 coordinator disconnected from port 50556
+2026-12-07 14:41:33 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:41:33 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:42:34 coordinator disconnected from port 50555
+2026-12-07 14:42:34 coordinator disconnected from port 50556
+2026-12-07 14:43:11 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:43:11 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:44:11 coordinator disconnected from port 50555
+2026-12-07 14:44:11 coordinator disconnected from port 50556
+2026-12-07 14:44:47 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:44:47 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:45:49 coordinator disconnected from port 50555
+2026-12-07 14:45:49 coordinator disconnected from port 50556
+2026-12-07 14:46:25 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:46:25 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:47:26 coordinator disconnected from port 50555
+2026-12-07 14:47:26 coordinator disconnected from port 50556
+2026-12-07 14:48:02 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:48:02 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:49:03 coordinator disconnected from port 50555
+2026-12-07 14:49:03 coordinator disconnected from port 50556
+2026-12-07 14:49:39 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:49:39 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:50:40 coordinator disconnected from port 50555
+2026-12-07 14:50:40 coordinator disconnected from port 50556
+2026-12-07 14:51:16 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:51:16 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:52:17 coordinator disconnected from port 50555
+2026-12-07 14:52:17 coordinator disconnected from port 50556
+2026-12-07 14:52:52 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:52:52 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:53:54 coordinator disconnected from port 50555
+2026-12-07 14:53:54 coordinator disconnected from port 50556
+2026-12-07 14:54:30 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:54:30 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:55:31 coordinator disconnected from port 50555
+2026-12-07 14:55:31 coordinator disconnected from port 50556
+2026-12-07 14:56:07 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:56:07 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:57:09 coordinator disconnected from port 50555
+2026-12-07 14:57:09 coordinator disconnected from port 50556
+2026-12-07 14:57:45 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:57:45 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 14:58:46 coordinator disconnected from port 50555
+2026-12-07 14:58:46 coordinator disconnected from port 50556
+2026-12-07 14:59:22 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 14:59:22 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:00:23 coordinator disconnected from port 50555
+2026-12-07 15:00:23 coordinator disconnected from port 50556
+2026-12-07 15:00:53 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:00:53 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:01:54 coordinator disconnected from port 50555
+2026-12-07 15:01:54 coordinator disconnected from port 50556
+2026-12-07 15:02:24 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:02:24 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:03:26 coordinator disconnected from port 50555
+2026-12-07 15:03:26 coordinator disconnected from port 50556
+2026-12-07 15:03:56 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:03:56 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:04:57 coordinator disconnected from port 50555
+2026-12-07 15:04:57 coordinator disconnected from port 50556
+2026-12-07 15:05:27 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:05:27 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:06:28 coordinator disconnected from port 50555
+2026-12-07 15:06:28 coordinator disconnected from port 50556
+2026-12-07 15:06:59 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:06:59 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:08:00 coordinator disconnected from port 50555
+2026-12-07 15:08:00 coordinator disconnected from port 50556
+2026-12-07 15:08:30 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:08:30 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:09:31 coordinator disconnected from port 50555
+2026-12-07 15:09:31 coordinator disconnected from port 50556
+2026-12-07 15:10:01 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:10:01 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:11:02 coordinator disconnected from port 50555
+2026-12-07 15:11:02 coordinator disconnected from port 50556
+2026-12-07 15:11:33 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:11:33 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:12:34 coordinator disconnected from port 50555
+2026-12-07 15:12:34 coordinator disconnected from port 50556
+2026-12-07 15:13:04 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:13:04 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:14:05 coordinator disconnected from port 50555
+2026-12-07 15:14:05 coordinator disconnected from port 50556
+2026-12-07 15:14:35 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:14:35 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:15:37 coordinator disconnected from port 50555
+2026-12-07 15:15:37 coordinator disconnected from port 50556
+2026-12-07 15:16:06 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:16:06 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:17:08 coordinator disconnected from port 50555
+2026-12-07 15:17:08 coordinator disconnected from port 50556
+2026-12-07 15:17:38 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:17:38 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:18:39 coordinator disconnected from port 50555
+2026-12-07 15:18:39 coordinator disconnected from port 50556
+2026-12-07 15:19:09 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:19:09 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:20:10 coordinator disconnected from port 50555
+2026-12-07 15:20:10 coordinator disconnected from port 50556
+2026-12-07 15:20:41 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:20:41 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:21:42 coordinator disconnected from port 50555
+2026-12-07 15:21:42 coordinator disconnected from port 50556
+2026-12-07 15:22:12 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:22:12 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:23:14 coordinator disconnected from port 50555
+2026-12-07 15:23:14 coordinator disconnected from port 50556
+2026-12-07 15:23:44 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:23:44 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:24:45 coordinator disconnected from port 50555
+2026-12-07 15:24:45 coordinator disconnected from port 50556
+2026-12-07 15:25:15 coordinator 10.8.100.2 connected on port 50555
+2026-12-07 15:25:15 coordinator 10.8.100.2 connected on port 50556
+2026-12-07 15:26:16 coordinator disconnected from port 50555
+2026-12-07 15:26:16 coordinator disconnected from port 50556

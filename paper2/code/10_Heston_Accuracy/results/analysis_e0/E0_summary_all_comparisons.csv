@@ -1,0 +1,12 @@
+comparison,item,ratio_wall,ratio_sensor,ratio_meaning,winner_wall,winner_sensor,agrees
+C1 card vs CPU-native 48t (frodo),A_cv_M250,0.618,0.795,CPU/card energy (>1: card wins),CPU,CPU,True
+C1 card vs CPU-native 48t (frodo),I_ft_M20480,0.653,0.833,CPU/card energy (>1: card wins),CPU,CPU,True
+C1 card vs CPU-native 48t (frodo),I_qe_M320,1.381,1.781,CPU/card energy (>1: card wins),card,card,True
+C1 card vs CPU-native 48t (frodo),P1_qe_M8,0.912,1.135,CPU/card energy (>1: card wins),CPU,card,False
+"C2 V100 vs card (each whole server, per path-step)",I_qe_M320,14.93,12.1,card/V100 energy (>1: V100 wins),V100,V100,True
+"C2 V100 vs card (each whole server, per path-step)",P1_qe_M8,17.05,13.77,card/V100 energy (>1: V100 wins),V100,V100,True
+"C2 V100 vs card (each whole server, per path-step)",I_ft_M20480,14.84,11.51,card/V100 energy (>1: V100 wins),V100,V100,True
+C3 V100 alone vs time-optimal split (Supermicro),"I FT 20480, 20,224,000 pairs",1.151,1.228,split/alone energy (>1: alone wins),V100 alone,V100 alone,True
+C4 plan vs V100 alone (both servers),book S model_E,0.946,1.09,plan/alone energy (<1: plan wins),plan,V100 alone,False
+C4 plan vs V100 alone (both servers),book S plan_v09,0.708,0.876,plan/alone energy (<1: plan wins),plan,plan,True
+C4 plan vs V100 alone (both servers),book N3 model_E,1.031,1.048,plan/alone energy (<1: plan wins),tie at the wall,V100 alone,n/a (tie)
